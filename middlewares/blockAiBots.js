@@ -1,6 +1,6 @@
 import path from 'node:path';
 
-const AI_USER_AGENT = /\b(?:claude-user|claude-code|codex(?:[_-][a-z0-9]+)*|chatgpt-user|perplexity-user)\b/i;
+const AI_USER_AGENT = /(?:^|[\s;(])claude-user(?=$|[\s;/)])/i;
 const LLMS_PATH = path.join(import.meta.dirname, '../public/llms.txt');
 
 export default (req, res, next) => {
