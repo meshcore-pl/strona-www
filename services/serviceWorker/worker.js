@@ -39,7 +39,7 @@ const fetchWithTimeout = (request, timeoutMs) => {
 	return fetch(request, { signal: controller.signal }).finally(() => clearTimeout(timer));
 };
 
-// An opaque response cannot answer a CORS request, so entries cached before a tag gained `crossorigin` are treated as a miss
+// Wpis typu `opaque` można zwrócić tylko dla żądania `no-cors`. Po dodaniu `crossorigin` taki wpis jest pomijany.
 const matchCached = async (key, request, cacheName) => {
 	const cached = await caches.match(key, { cacheName, ignoreVary: true });
 	return cached?.type === 'opaque' && request.mode !== 'no-cors' ? undefined : cached;
@@ -63,7 +63,7 @@ const networkFirst = async (event, request, cacheName, maxEntries) => {
 
 const pageKey = url => new Request(url.origin + url.pathname);
 
-// A redirected response cannot be served for a navigation request, so it is stored as a plain copy
+// Zapisujemy zwykłą kopię, bo przeglądarka odrzuca odpowiedź uzyskaną po przekierowaniu, gdy tryb przekierowań żądania jest inny niż `follow`.
 const unredirect = async response => response.redirected
 	? new Response(await response.blob(), { status: response.status, statusText: response.statusText, headers: response.headers })
 	: response;
@@ -79,7 +79,7 @@ const storePage = async (url, response) => {
 const cachedPage = async url => await caches.match(pageKey(url), { cacheName: PAGES_CACHE })
 	?? caches.match(new Request(url.origin + ENDPOINTS.offline), { cacheName: PAGES_CACHE });
 
-// Promise.race instead of AbortSignal: re-creating a navigate request with init changes its mode and redirect handling.
+// Używamy `Promise.race`, bo przekazanie `signal` do `fetch(request, init)` zmienia tryb `navigate` na `same-origin` i wpływa na obsługę przekierowań.
 const handleNavigation = async (event, request, url) => {
 	const network = (async () => {
 		const response = await event.preloadResponse ?? await fetch(request);
