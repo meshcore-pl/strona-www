@@ -46,7 +46,7 @@ export const page = async (req, res) => {
 		refreshedAt: formatRefreshedAt(stats?.lastRefreshedAt),
 		localRegions,
 		locodes: getLocodes(voivodeship.code),
-		channels: [...new Set(['Public', ...commonChannels, ...country.channels, ...voivodeship.channels])]
+		channels: [...new Set(['Public', ...commonChannels, ...country.channels, ...voivodeship.channels, ...voivodeship.unscopedChannels])]
 			.map(channel => ({ channel, description: channelDescriptions[channel] ?? 'Kanał regionalny.' })),
 		communities: [
 			{ name: 'Cała Polska', url: country.socials.discord },

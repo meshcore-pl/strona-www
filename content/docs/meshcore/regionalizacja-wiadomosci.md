@@ -3,7 +3,7 @@ title: Regionalizacja wiadomości
 description: Jak działa regionalizacja wiadomości kanałowych w MeshCore - konfiguracja CLI, ustawianie regionu w aplikacji i schemat regionów w Polsce.
 canonical: /dokumentacja/meshcore/regionalizacja-wiadomosci
 createdAt: 3.08.2026
-updatedAt: 26.11.2026
+updatedAt: 1.12.2026
 ---
 
 # Regionalizacja wiadomości - filtrowanie kanałów w MeshCore {toc: Regionalizacja wiadomości}
@@ -66,6 +66,8 @@ Wyjątkiem w opisanych konfiguracjach jest województwo wielkopolskie, w którym
 
 Kanał nazwany od miasta może korzystać z regionu wojewódzkiego. Na przykład kanał `#krakow` korzysta z regionu `pl-ma`.
 
+Kanał `#szczecin` jest używany najprawdopodobniej bez regionu.
+
 ### Regiony lokalne
 
 Pod regionem wojewódzkim można dodać region lokalny, np. miasta lub powiatu. Region lokalny jest opcjonalny i nie zastępuje wojewódzkiego ani krajowego.
@@ -79,7 +81,7 @@ Pod regionem wojewódzkim można dodać region lokalny, np. miasta lub powiatu. 
 | Rzeszów i powiat rzeszowski         | `rze`    | `pl`             | `#rzeszow`               |
 | Wrocław i powiat wrocławski         | `wro`    | `pl-ds`          | `#wroclaw`, `#wroc-tech` |
 | Zielona Góra i powiat zielonogórski | `zgora`  | `pl-lb`          | brak danych              |
-| Zachód Polski                       | `zachod` | `pl`             | `#zachod`, `#szczecin`   |
+| Zachód Polski                       | `zachod` | `pl`             | `#zachod`                |
 | Łódź i powiat łódzki wschodni       | `ldz`    | `pl-ld`          | `#lodz`                  |
 | Trójmiasto i powiat gdański         | `gdn`    | `pl-pm`          | `#pomorskie`, `#bot`     |
 

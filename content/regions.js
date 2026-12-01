@@ -118,6 +118,7 @@ const MESHCORE_REGIONS = {
 			name: 'zachodniopomorskie',
 			scope: 'pl-zp',
 			channels: ['#zachodniopomorskie'],
+			unscopedChannels: ['#szczecin'],
 			neighbors: ['pm', 'wlkp', 'lb'],
 		},
 	},
@@ -156,7 +157,7 @@ const MESHCORE_REGIONS = {
 		zachod: {
 			name: 'Zachód Polski',
 			scope: 'zachod',
-			channels: ['#zachod', '#szczecin'],
+			channels: ['#zachod'],
 			voivodeships: ['ds', 'lb', 'wlkp', 'zp'],
 			automatic: true,
 		},

@@ -15,7 +15,6 @@ const RG_RADIO_SETTINGS = { frequency: 869618, bandwidth: 62500, spreading_facto
 let highlighterPromise = null;
 let regionData, rootScope;
 let exportChannels = [];
-let unassignedScope = '';
 const channelSelections = new Map();
 
 const fetchData = async url => {
@@ -176,18 +175,21 @@ const buildChannels = (home, city, neighbors) => {
 	});
 
 	const regionalChannels = channels.filter(({ channel }) => !regionData.commonChannels.includes(channel));
+	const unscopedChannels = codes.flatMap(code => (regionData.voivodeships[code].unscopedChannels ?? [])
+		.map(channel => ({ channel, scope: null })));
 	return [
 		{ channel: 'Public', scope: null },
 		...commonChannels,
 		...regionalChannels,
+		...unscopedChannels,
 	];
 };
 
 const getChannelOptions = rows => {
 	const channels = new Map();
 	for (const { channel, scope } of rows) {
-		const scopes = channels.get(channel) ?? new Set(regionData.commonChannels.includes(channel) || scope === null ? [''] : []);
-		[scope ?? []].flat().forEach(value => scopes.add(value));
+		const scopes = channels.get(channel) ?? new Set(regionData.commonChannels.includes(channel) ? [''] : []);
+		[scope ?? ''].flat().forEach(value => scopes.add(value));
 		channels.set(channel, scopes);
 	}
 	return [...channels].map(([name, scopes]) => ({ name, scopes: [...scopes] }));
@@ -274,19 +276,13 @@ const renderChannelTable = () => {
 	const selectable = !document.getElementById('rg-import').hidden;
 
 	const rows = exportChannels.map(channel => createChannelRow([createChannelName(channel, selectable), createScopeControl(channel), regionData.channelDescriptions[channel.name] || '']));
-	if (unassignedScope) {
-		const code = document.createElement('code');
-		code.textContent = unassignedScope;
-		rows.push(createChannelRow(['Brak danych', code, '']));
-	}
 	document.getElementById('rg-channels').replaceChildren(...rows);
 
 	updateExportButton();
 };
 
-const renderChannels = (rows, scopeWithoutChannel) => {
+const renderChannels = rows => {
 	exportChannels = getChannelOptions(rows);
-	unassignedScope = scopeWithoutChannel;
 	renderChannelTable();
 };
 
@@ -556,7 +552,7 @@ const renderOutput = () => {
 
 	setCode('rg-tree', buildTreePreview(tree));
 
-	renderChannels(buildChannels(home, city, neighbors), city && !channelsForScope(city).length ? city : '');
+	renderChannels(buildChannels(home, city, neighbors));
 
 	document.getElementById('rg-community-groups').replaceChildren(...[rootScope, home, ...neighbors].map(code => {
 		const tr = document.createElement('tr');

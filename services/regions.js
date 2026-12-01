@@ -3,8 +3,8 @@ import { slugify } from './markdown.js';
 
 const { country, voivodeships, localRegions, commonChannels, channelDescriptions } = data;
 
-const toVoivodeship = ([code, { name, scope, channels, neighbors, socials = {} }]) => ({
-	code, slug: slugify(name), name, scope, parentScope: country.scope, channels, neighbors, socials,
+const toVoivodeship = ([code, { name, scope, channels, unscopedChannels = [], neighbors, socials = {} }]) => ({
+	code, slug: slugify(name), name, scope, parentScope: country.scope, channels, unscopedChannels, neighbors, socials,
 });
 
 const toLocalRegion = ([code, { name, scope, parentScope, channels, voivodeships: codes, automatic = false, socials = {} }]) => ({

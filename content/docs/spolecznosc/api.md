@@ -2,7 +2,7 @@
 title: Publiczne API
 description: Adresy, parametry i przykładowe odpowiedzi publicznego API MeshCore Polska. Regiony i kanały, węzły, statystyki sieci i aktualności.
 canonical: /dokumentacja/spolecznosc/api
-createdAt: 26.11.2026
+createdAt: 1.12.2026
 themeColor: '#10131b'
 ---
 
@@ -74,6 +74,8 @@ Odpowiedź na `GET /regions` zawiera w obiekcie `data` poniższe pola.
 Kanałów wspólnych można używać bez regionu lub z regionem uzgodnionym lokalnie. Kanału `#emergency` zalecamy używać bez regionu.
 
 ### Województwo
+Pole `unscopedChannels` zawiera kanały używane bez regionu w danym województwie.
+
 W przykładzie odpowiedzi na `GET /regions/voivodeships/zp` lista `localRegions` została skrócona do jednego wpisu.
 
 ```json
@@ -88,6 +90,7 @@ W przykładzie odpowiedzi na `GET /regions/voivodeships/zp` lista `localRegions`
     "scope": "pl-zp",
     "parentScope": "pl",
     "channels": ["#zachodniopomorskie"],
+    "unscopedChannels": ["#szczecin"],
     "neighbors": ["pm", "wlkp", "lb"],
     "socials": {},
     "localRegions": [
