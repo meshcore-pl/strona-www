@@ -48,6 +48,7 @@ const build = () => {
 				slug,
 				title: data.title,
 				description: data.description || '',
+				featured: data.featured === true,
 				source,
 				sourceUrl: data.sourceUrl || null,
 				sourceAuthor: data.sourceUrl ? authors[data.sourceAuthor] : null,

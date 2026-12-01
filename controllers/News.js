@@ -3,7 +3,10 @@ import { renderFeed, getFeedPath, FEED_TITLE } from '../services/newsFeed.js';
 import RenderError from '../utils/renderError.js';
 import { getRandomTip } from '../content/tips.js';
 
-export const index = (req, res) => res.render('news/index.ejs', { posts: news.posts, tags: news.tags, tip: getRandomTip() });
+export const index = (req, res) => {
+	const posts = news.posts.toSorted((a, b) => Number(b.featured) - Number(a.featured));
+	res.render('news/index.ejs', { posts, tags: news.tags, tip: getRandomTip() });
+};
 
 export const tag = (req, res) => {
 	const newsTag = news.getTag(req.params.tag);

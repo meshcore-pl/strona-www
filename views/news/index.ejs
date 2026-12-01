@@ -49,6 +49,7 @@
 					<% if (post.description) { %><p class="news-post-card__desc"><%= post.description %></p><% } %>
 					<div class="news-post-card__tags">
 						<div class="news-post-card__tags-list">
+							<% if (post.featured) { %><span class="panel pill news-tag">📌 Przypięte</span><% } %>
 							<% post.tags.forEach(tag => { %><span class="panel pill news-tag"><%= tag.label %></span><% }) %>
 						</div>
 						<span class="pill news-source news-source--<%= post.source.slug %>" title="<%= post.source.description %>"><%= post.source.label %></span>
