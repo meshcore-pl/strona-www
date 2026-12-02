@@ -3,7 +3,7 @@ title: Ładowarka solarna CN3791 MPPT - schemat
 description: Schemat modułu ładowarki solarnej CN3791 MPPT - podłączenie panelu słonecznego i akumulatora Li-ion/LiPo 3,7 V, typ złączy i materiał wideo.
 canonical: /dokumentacja/schematy/cn3791-mppt
 createdAt: 21.08.2026
-updatedAt: 09.11.2026
+updatedAt: 9.11.2026
 themeColor: '#e0e7ed'
 ---
 

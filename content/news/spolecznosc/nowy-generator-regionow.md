@@ -2,7 +2,7 @@
 title: Nowy generator regionów, statystyki i rozwój społeczności
 description: Nowe możliwości generatora regionów, import konfiguracji MeshCore, statystyki wojewódzkie, kanały RSS, rozszerzone publiczne API i rekrutacja do zespołu Discord.
 createdAt: 26.11.2026
-updatedAt: 01.12.2026
+updatedAt: 1.12.2026
 image: /images/screens/nowy-generator-regionow.jpg
 imageAlt: Generator regionów MeshCore z wyborem sprzętu i ustawieniami repeatera
 tags: [Społeczność, Narzędzia]
