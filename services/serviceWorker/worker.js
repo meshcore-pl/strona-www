@@ -69,6 +69,7 @@ const unredirect = async response => response.redirected
 	: response;
 
 const storePage = async (url, response) => {
+	if (url.searchParams.get('utm_source') === 'chatgpt.com') return;
 	if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) return;
 
 	const plain = await unredirect(response);

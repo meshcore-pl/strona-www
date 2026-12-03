@@ -12,6 +12,7 @@ import WebRouter from './routes/Web.js';
 import timeout from './middlewares/timeout.js';
 import cors from './middlewares/cors.js';
 import blockAiBots from './middlewares/blockAiBots.js';
+import chatgptNotice from './middlewares/chatgptNotice.js';
 import logger from './global/middlewares/morgan.js';
 import * as limiter from './middlewares/ratelimit.js';
 
@@ -79,6 +80,7 @@ app.use('/api', noindex);
 if (isProd) app.use(limiter.global);
 app.use(timeout());
 app.use(blockAiBots);
+app.use(chatgptNotice);
 app.use(express.urlencoded({ extended: false, limit: '8kb' }));
 
 

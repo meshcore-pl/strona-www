@@ -42,6 +42,10 @@
 	</footer>
 <% } %>
 <% if (locals.outro) { %></div><% } %>
+<% if (locals.chatgptNotice) { %>
+	<%- include('./chatgpt-notice.ejs') %>
+	<script type="module" src="/js/chatgpt-notice.js"></script>
+<% } %>
 
 <script type="module" src="/js/haptics.js"></script>
 <script type="module" src="/js/nav.js"></script>

@@ -35,7 +35,7 @@ const seo = buildSeo(domain, { ...locals, title });
 		docs: ['docs', 'docs/cards', 'docs/layout', 'docs/sidebar', 'docs/content', 'docs/responsive'],
 	};
 	const pageSheets = (locals.css ? (Array.isArray(css) ? css : [css]) : []).flatMap(sheet => BUNDLES[sheet] || sheet);
-	[...BASE_SHEETS, ...pageSheets].forEach(sheet => { %><link rel="stylesheet" href="<%= sheet.startsWith('http') ? sheet : `/css/${sheet}.css` %>"<%= sheet.startsWith('http') ? ' crossorigin' : '' %>>
+	[...BASE_SHEETS, ...pageSheets, ...(locals.chatgptNotice ? ['chatgpt-notice'] : [])].forEach(sheet => { %><link rel="stylesheet" href="<%= sheet.startsWith('http') ? sheet : `/css/${sheet}.css` %>"<%= sheet.startsWith('http') ? ' crossorigin' : '' %>>
 	<% }) %>
 
 </head>

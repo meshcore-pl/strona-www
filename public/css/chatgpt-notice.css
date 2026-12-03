@@ -1,0 +1,76 @@
+#chatgpt-notice {
+	width: min(760px, calc(100% - 32px));
+	max-width: none;
+	max-height: calc(100dvh - 32px);
+	margin: auto;
+	padding: clamp(24px, 5vw, 44px) clamp(22px, 5vw, 52px);
+	overflow-y: auto;
+	border: 1px solid var(--border-strong);
+	border-radius: var(--radius);
+	background: var(--card);
+	color: var(--text);
+	box-shadow: var(--shadow-card), 0 32px 100px -24px rgba(0, 0, 0, .8), 0 0 70px -20px rgba(0, 0, 0, .8);
+	line-height: 1.7;
+}
+
+#chatgpt-notice::backdrop {
+	background: rgba(4, 6, 10, .8);
+	-webkit-backdrop-filter: blur(6px);
+	backdrop-filter: blur(6px);
+}
+
+#chatgpt-notice-title {
+	margin: 0 0 22px;
+	padding-bottom: 22px;
+	border-bottom: 1px solid var(--border);
+	font-size: var(--fs-heading-md);
+	line-height: 1.25;
+	text-align: center;
+	text-wrap: balance;
+}
+
+#chatgpt-notice-title:focus {
+	outline: 0;
+}
+
+#chatgpt-notice-title span {
+	color: var(--red-bright);
+	text-shadow: 0 0 32px rgba(0, 0, 0, .8);
+}
+
+#chatgpt-notice p {
+	color: #c3c9d8;
+	text-wrap: pretty;
+}
+
+#chatgpt-notice p:last-child {
+	margin-bottom: 0;
+}
+
+#chatgpt-notice a {
+	color: var(--blue);
+	font-weight: 700;
+	text-underline-offset: 3px;
+}
+
+#chatgpt-notice a:hover {
+	color: var(--blue-hover);
+}
+
+#chatgpt-notice .actions {
+	margin-top: 28px;
+}
+
+#chatgpt-notice .btn {
+	min-width: min(280px, 100%);
+}
+
+@media (max-width: 600px) {
+	#chatgpt-notice {
+		font-size: var(--fs-base);
+	}
+
+	#chatgpt-notice-title {
+		font-size: var(--fs-heading-sm);
+	}
+}
