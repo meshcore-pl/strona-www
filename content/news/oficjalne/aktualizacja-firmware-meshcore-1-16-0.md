@@ -47,7 +47,7 @@ Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.i
 - Domyślny interwał advertu typu flood zwiększony do 47 godzin (wcześniej 12) ([#2608](https://github.com/meshcore-dev/MeshCore/pull/2608))
 - Zmiana częstotliwości client repeat (off-grid) dla UE - z 869,0 na 869,495 MHz ([#2604](https://github.com/meshcore-dev/MeshCore/pull/2604))
 - Walidacja CLI dla `rxdelay`, `txdelay` i `direct.txdelay` ([#2443](https://github.com/meshcore-dev/MeshCore/pull/2443))
-- Heltec T096 - obsługa węzła czujnikowego ([#2576](https://github.com/meshcore-dev/MeshCore/pull/2576))
+- Heltec T096 - obsługa czujnika ([#2576](https://github.com/meshcore-dev/MeshCore/pull/2576))
 - Naprawiono companiona USB dla Heltec E290 ([#2562](https://github.com/meshcore-dev/MeshCore/pull/2562))
 - Przeprojektowano logikę ponownego łączenia companiona WiFi na nieblokującą ([#2493](https://github.com/meshcore-dev/MeshCore/pull/2493))
 - Zmniejszono zużycie RAM na starszych płytkach ([#2497](https://github.com/meshcore-dev/MeshCore/pull/2497))

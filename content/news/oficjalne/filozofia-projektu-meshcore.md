@@ -36,7 +36,7 @@ Mając na uwadze te ograniczenia, zabrałem się za projektowanie czegoś nowego
 
 ## Podział pracy, praw i odpowiedzialności
 Podobnie jak Reticulum, MeshCore jednoznacznie przenosi odpowiedzialność za trasowanie pakietów wyłącznie na repeatery.
-Węzły brzegowe, takie jak klienci czatu czy węzły czujnikowe, nie zaśmiecają eteru.
+Węzły brzegowe, takie jak klienci czatu czy czujniki, nie zaśmiecają eteru.
 Repeatery zwykle montowane są w dobrych, wyniesionych lokalizacjach i mają stałą pozycję.
 Węzły brzegowe mogą się przemieszczać (rozszerzenia protokołu wspomagające i optymalizujące mobilne węzły są wciąż w fazie rozwoju).
 

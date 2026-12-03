@@ -137,7 +137,7 @@ Zmiany dotyczące `mapa.meshcorepolska.org` znajdziesz osobno: kliknij ikonę `i
 
 ## v1.7.2 (15.09.2026)
 1. Rozwiązano znane problemy z CSP (Content-Security-Policy).
-2. Dodano wpis [Wprowadzenie do węzłów czujnikowych](https://meshcorepolska.org/aktualnosci/poradnik/wprowadzenie-do-wezlow-czujnikowych) w Aktualnościach.
+2. Dodano wpis [Wprowadzenie do czujników](https://meshcorepolska.org/aktualnosci/poradnik/wprowadzenie-do-wezlow-czujnikowych) w Aktualnościach.
 3. Zaktualizowano zależności backendu do najnowszej wersji.
 4. Różne drobne poprawki.
 

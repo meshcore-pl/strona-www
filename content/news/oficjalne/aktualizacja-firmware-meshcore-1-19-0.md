@@ -1,6 +1,6 @@
 ---
 title: Zmiany w firmware MeshCore 1.19.0 - telemetria GPS i dostęp tylko do odczytu
-description: MeshCore 1.19.0 pozwala śledzić ruch węzłów przez telemetrię GPS i dodaje hasło dostępu tylko do odczytu dla repeaterów i węzłów czujnikowych.
+description: MeshCore 1.19.0 pozwala śledzić ruch węzłów przez telemetrię GPS i dodaje hasło dostępu tylko do odczytu dla repeaterów i czujników.
 createdAt: 03.12.2026
 themeColor: '#21263d'
 sourceUrl: https://blog.meshcore.io/2026/12/03/release-1-19-0
@@ -16,8 +16,8 @@ Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.i
 
 ## Nowe funkcje
 - Interfejs companiona - dwukrotne kliknięcie przycisku menu blokuje joystick ([#3931](https://github.com/meshcore-dev/MeshCore/pull/3931))
-- Subskrypcja telemetrii GPS może wysyłać nową pozycję, gdy węzeł czujnikowy przemieści się o określoną odległość ([#3936](https://github.com/meshcore-dev/MeshCore/pull/3936))
-- Repeatery i węzły czujnikowe - dodano hasło `ro.password` do logowania z uprawnieniami tylko do odczytu ([#4014](https://github.com/meshcore-dev/MeshCore/pull/4014))
+- Subskrypcja telemetrii GPS może wysyłać nową pozycję, gdy czujnik przemieści się o określoną odległość ([#3936](https://github.com/meshcore-dev/MeshCore/pull/3936))
+- Repeatery i czujniki - dodano hasło `ro.password` do logowania z uprawnieniami tylko do odczytu ([#4014](https://github.com/meshcore-dev/MeshCore/pull/4014))
 
 ## Usprawnienia
 - Thinknode M1 - włączono GPS w wariancie companiona USB ([#3929](https://github.com/meshcore-dev/MeshCore/pull/3929))
@@ -37,4 +37,4 @@ Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.i
 - Naprawiono nadpisywanie wpisu administratora, gdy lista kontroli dostępu klientów (ACL) jest w całości zajęta przez administratorów ([#3950](https://github.com/meshcore-dev/MeshCore/pull/3950))
 - Poprawiono zakończenie ciągów znaków z nazwami kontaktów ([#3945](https://github.com/meshcore-dev/MeshCore/pull/3945))
 - Interfejs companiona informuje o braku pakietów ogłoszeniowych (advertów) lub odczytów z czujników ([#3914](https://github.com/meshcore-dev/MeshCore/pull/3914))
-- CLI węzłów czujnikowych - dodano sprawdzenia dla polecenia `io` ([#3974](https://github.com/meshcore-dev/MeshCore/pull/3974))
+- CLI czujników - dodano sprawdzenia dla polecenia `io` ([#3974](https://github.com/meshcore-dev/MeshCore/pull/3974))

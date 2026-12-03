@@ -8,7 +8,7 @@ tags: [Poradnik, Sprzęt, Oprogramowanie]
 ---
 
 # Węzeł MeshCore z czujnikiem obecności LD2410S
-![Projekt węzła czujnikowego MeshCore z LD2410S](https://blog.meshcore.io/assets/images/2026/11/26/hero.jpg)
+![Projekt czujnika MeshCore z LD2410S](https://blog.meshcore.io/assets/images/2026/11/26/hero.jpg)
 
 _Scott Powell, główny programista firmware MeshCore_
 
@@ -33,7 +33,7 @@ Opcjonalnie podłącz `OT2` do wejścia cyfrowego płytki. Pin sygnalizuje stan 
 
 ## Firmware i kompilacja
 
-Kod węzła czujnikowego zależy od podłączonego modułu i tego, jak węzeł ma reagować na odczyty. Punktem wyjścia jest przykład `simple_sensor` z repozytorium MeshCore. Na jego podstawie powstał gotowy wariant dla LD2410S. Więcej o szablonie przeczytasz we [wprowadzeniu do węzłów czujnikowych](/aktualnosci/poradnik/wprowadzenie-do-wezlow-czujnikowych).
+Kod czujnika zależy od podłączonego modułu i tego, jak węzeł ma reagować na odczyty. Punktem wyjścia jest przykład `simple_sensor` z repozytorium MeshCore. Na jego podstawie powstał gotowy wariant dla LD2410S. Więcej o szablonie przeczytasz we [wprowadzeniu do czujników](/aktualnosci/poradnik/wprowadzenie-do-wezlow-czujnikowych).
 
 1. Sklonuj [repozytorium MeshCore Sensor Playground](https://github.com/ripplebiz/MeshCore-sensor-playground) i przełącz się na gałąź `dev`.
 2. Otwórz projekt w Visual Studio Code z rozszerzeniem PlatformIO.

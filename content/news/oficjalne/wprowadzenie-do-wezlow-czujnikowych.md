@@ -1,6 +1,6 @@
 ---
-title: Węzeł czujnikowy MeshCore - budowa firmware simple_sensor
-description: Jak zbudować firmware węzła czujnikowego MeshCore na bazie simple_sensor? Poradnik Scotta Powella - PlatformIO, alarmy, telemetria i własne komendy CLI.
+title: Czujnik MeshCore - budowa firmware simple_sensor
+description: Jak zbudować firmware czujnika MeshCore na bazie simple_sensor? Poradnik Scotta Powella - PlatformIO, alarmy, telemetria i własne komendy CLI.
 createdAt: 14.09.2026
 themeColor: '#031327'
 sourceUrl: https://blog.meshcore.io/2026/09/14/sensor-intro
@@ -8,14 +8,14 @@ sourceAuthor: scott-powell
 tags: [Poradnik, Oprogramowanie]
 ---
 
-# Jak zbudować firmware węzła czujnikowego MeshCore?
-![Węzeł czujnikowy MeshCore](https://blog.meshcore.io/assets/images/2026/09/14/sensor_mesh.jpg)
+# Jak zbudować firmware czujnika MeshCore?
+![Czujnik MeshCore](https://blog.meshcore.io/assets/images/2026/09/14/sensor_mesh.jpg)
 
 _Scott Powell, główny programista firmware MeshCore_
 
-Węzeł czujnikowy (sensor node) jest w MeshCore dużo trudniejszy w uruchomieniu niż pozostałe typy węzłów, ponieważ - w przeciwieństwie do repeatera, companiona i room serwera - nie budujemy dla niego gotowych wariantów wraz z każdym wydaniem. Wymaga to więc pewnej wiedzy programistycznej.
+Czujnik (ang. sensor node) jest w MeshCore dużo trudniejszy w uruchomieniu niż pozostałe typy węzłów, ponieważ - w przeciwieństwie do repeatera, companiona i room serwera - nie budujemy dla niego gotowych wariantów wraz z każdym wydaniem. Wymaga to więc pewnej wiedzy programistycznej.
 
-Powód jest prosty: liczba możliwych dostosowań, które trzeba by obsłużyć, jest zbyt duża - musiałyby powstać tysiące wariantów. Dlatego węzeł czujnikowy trzeba zaprojektować pod konkretny cel, na przykład monitorowanie poziomu wody w zbiorniku.
+Powód jest prosty: liczba możliwych dostosowań, które trzeba by obsłużyć, jest zbyt duża - musiałyby powstać tysiące wariantów. Dlatego czujnik trzeba zaprojektować pod konkretny cel, na przykład monitorowanie poziomu wody w zbiorniku.
 
 ## Konfiguracja środowiska
 Potrzebne narzędzia to [VSCode](https://code.visualstudio.com/download) oraz zainstalowane w nim rozszerzenie [PlatformIO](https://platformio.org/). Sklonuj repozytorium firmware'u MeshCore za pomocą Gita:
@@ -60,7 +60,7 @@ build_flags =
 ```
 
 ## Podstawowe pojęcia
-Węzły czujnikowe obsługują następujące funkcje:
+Czujniki obsługują następujące funkcje:
 
 - Alarmy (z priorytetem wysokim lub niskim)
 - Zapytania telemetryczne (inne węzły mogą pobrać telemetrię z tego węzła)
@@ -87,7 +87,7 @@ Alarmy o wysokim priorytecie ponawiają wysyłkę do węzłów z listy ACL mają
 ## Telemetria
 Telemetria działa automatycznie, bo to podstawowy mechanizm MeshCore. Obiekt `sensor`, zdefiniowany w danym targecie/wariancie płytki, zajmuje się kodowaniem LPP wszystkich zebranych odczytów telemetrycznych.
 
-Zazwyczaj to inne węzły proszą węzeł czujnikowy o telemetrię, a on na to odpowiada. Wkrótce subskrypcje wypychania telemetrii pozwolą węzłom czujnikowym samodzielnie wysyłać telemetrię do subskrybentów, gdy wartości zmienią się o minimalną zadaną deltę. Subskrybent może wysłać żądanie SUBSCRIBE określające np. zmianę temperatury o 2 stopnie Celsjusza.
+Zazwyczaj to inne węzły proszą czujnik o telemetrię, a on na to odpowiada. Wkrótce subskrypcje wypychania telemetrii pozwolą czujnikom samodzielnie wysyłać telemetrię do subskrybentów, gdy wartości zmienią się o minimalną zadaną deltę. Subskrybent może wysłać żądanie SUBSCRIBE określające np. zmianę temperatury o 2 stopnie Celsjusza.
 
 Wypychanie telemetrii ma wbudowane zabezpieczenia przed nadużyciami:
 
@@ -134,4 +134,4 @@ bool handleCustomCommand(uint32_t sender_timestamp, char* command, char* reply) 
 }
 ```
 
-Takie podejście łatwo dostosować do potrzeb konkretnego węzła czujnikowego. Zwróć `true`, gdy komenda została obsłużona, a odpowiedź umieść w buforze `reply` - trafi ona do węzła, który wysłał komendę.
+Takie podejście łatwo dostosować do potrzeb konkretnego czujnika. Zwróć `true`, gdy komenda została obsłużona, a odpowiedź umieść w buforze `reply` - trafi ona do węzła, który wysłał komendę.

@@ -21,7 +21,7 @@ Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.i
 - Dodano CLI companiona, w tym nowy typ `TXT_TYPE_CLI_COMMAND (3)` ([#3298](https://github.com/meshcore-dev/MeshCore/pull/3298))
 - CLI companiona - dodano komendy `reboot`, `poweroff` i `shutdown` ([#3442](https://github.com/meshcore-dev/MeshCore/pull/3442))
 - Companion - ekran wykrywania węzłów ([#3279](https://github.com/meshcore-dev/MeshCore/pull/3279))
-- Węzły czujnikowe - wysyłanie telemetrii push z obsługą subskrypcji i jej anulowania ([#3402](https://github.com/meshcore-dev/MeshCore/pull/3402))
+- Czujniki - wysyłanie telemetrii push z obsługą subskrypcji i jej anulowania ([#3402](https://github.com/meshcore-dev/MeshCore/pull/3402))
 - Companion - obsługa telemetrii push ([#3497](https://github.com/meshcore-dev/MeshCore/pull/3497))
 - CLI companiona - nowa komenda `get/set tz.offset` ([#3329](https://github.com/meshcore-dev/MeshCore/pull/3329))
 

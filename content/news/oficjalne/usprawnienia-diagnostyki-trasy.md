@@ -68,7 +68,7 @@ Dla repeaterów, room serwerów i czujników, adverty w trybie flood będą uży
 
 Dla room serwerów to ustawienie jest też używane, gdy room wysyła nowe/niezsynchronizowane wiadomości.
 
-Dla węzłów czujnikowych to ustawienie jest też używane przy wysyłaniu wiadomości alarmowych do zarejestrowanych węzłów na liście ACL.
+Dla czujników to ustawienie jest też używane przy wysyłaniu wiadomości alarmowych do zarejestrowanych węzłów na liście ACL.
 
 ## Dodatkowo: wykrywanie pętli
 Wraz z wydaniem firmware repeatera v1.14.0 pojawia się też nowa funkcja _wykrywania pętli_ (loop detection). Z poziomu CLI można teraz odczytać/ustawić nowe ustawienie **loop.detect**. Może przyjmować jedną z wartości: **off, minimal, moderate** lub **strict**.
