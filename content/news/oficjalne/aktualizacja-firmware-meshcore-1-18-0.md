@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # BLE i Wi-Fi w jednym firmware oraz CLI companiona w MeshCore 1.18.0
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-15 października 2026 ukazało się wydanie oprogramowania **v1.18.0** dla MeshCore.
-Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.io).
+15 października 2026 ukazała się wersja **v1.18.0** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
 
 ## Nowe funkcje
 - Rozbudowano CLI companiona o obsługę Wi-Fi, m.in. komendy `wifi.enabled` i `wifi.status` ([#3357](https://github.com/meshcore-dev/MeshCore/pull/3357))

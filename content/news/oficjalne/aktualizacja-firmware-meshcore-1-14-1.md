@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Kontrola duty cycle metodą token bucket w MeshCore 1.14.1
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-20 marca 2026 ukazało się wydanie oprogramowania **v1.14.1** dla MeshCore.
-Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.io).
+20 marca 2026 ukazała się wersja **v1.14.1** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
 
 ## Lista zmian
 - Dodano obsługę GPS dla SenseCAP Solar P1 ([#1589](https://github.com/meshcore-dev/MeshCore/pull/1589))

@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Domyślny zakres regionu i aktualizacje OTA w MeshCore 1.15.0
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-19 kwietnia 2026 ukazało się wydanie oprogramowania **v1.15.0** dla MeshCore.
-Najnowszy firmware pobierzesz z [flasher.meshcore.io](https://flasher.meshcore.io).
+19 kwietnia 2026 ukazała się wersja **v1.15.0** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
 
 ## Lista zmian
 - Obsługa domyślnego zakresu (Default Scope)
