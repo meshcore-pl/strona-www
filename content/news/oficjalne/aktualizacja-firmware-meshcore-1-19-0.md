@@ -11,8 +11,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Telemetria GPS i dostęp tylko do odczytu w MeshCore 1.19.0
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-3 grudnia 2026 ukazała się wersja **v1.19.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
+3 grudnia 2026 r. ukazała się wersja **v1.19.0** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Interfejs companiona - dwukrotne kliknięcie przycisku menu blokuje joystick ([#3931](https://github.com/meshcore-dev/MeshCore/pull/3931))

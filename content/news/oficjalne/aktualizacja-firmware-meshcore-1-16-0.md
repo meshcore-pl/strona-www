@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Ograniczanie ruchu flood i rozszerzone ACK w MeshCore 1.16.0
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-6 czerwca 2026 ukazała się wersja **v1.16.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
+6 czerwca 2026 r. ukazała się wersja **v1.16.0** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Nowa zmienna konfiguracyjna CLI `flood.max.unscoped`, ograniczająca ruch flood bez określonego zakresu (unscoped) ([#2661](https://github.com/meshcore-dev/MeshCore/pull/2661))

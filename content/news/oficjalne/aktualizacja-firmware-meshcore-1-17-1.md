@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Naprawa nadawania na Heltec T096 i komendy FEM w MeshCore 1.17.1
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-14 sierpnia 2026 ukazała się wersja **v1.17.1** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
+14 sierpnia 2026 r. ukazała się wersja **v1.17.1** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Nowe komendy CLI `get/set radio.fem.rxgain/txgain` (txgain wyłącznie na Station G3), poprawiono mapowanie preferencji dla `radio.fem.rxgain` ([#3137](https://github.com/meshcore-dev/MeshCore/pull/3137))

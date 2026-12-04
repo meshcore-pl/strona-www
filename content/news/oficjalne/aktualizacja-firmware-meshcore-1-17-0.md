@@ -12,8 +12,8 @@ tags: [Lista zmian, Oprogramowanie]
 # Radio LR2021 i konfiguracja w formacie JSON w MeshCore 1.17.0
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
-9 sierpnia 2026 ukazała się wersja **v1.17.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz wgrać MeshCore na urządzenie lub zaktualizować już zainstalowaną wersję.
+9 sierpnia 2026 r. ukazała się wersja **v1.17.0** oprogramowania MeshCore.
+Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Companion - dodano temperaturę MCU do telemetrii sensorów ([#2987](https://github.com/meshcore-dev/MeshCore/pull/2987))
