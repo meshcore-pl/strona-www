@@ -19,7 +19,8 @@ export const validateFields = ({ username, email, subject = '', message }) => {
 export const verifySender = async ({ email, token, ip }) => {
 	if (!await verifyTurnstile(token, ip)) return 'Weryfikacja captcha Cloudflare Turnstile nie powiodła się. Odśwież stronę i spróbuj ponownie.';
 	if (!await verifyMx(email)) return 'Domena podanego adresu e-mail nie przyjmuje poczty.';
-	if ((await tcpClient.checkTempEmail(email))?.blacklisted) return 'Tymczasowe adresy e-mail są niedozwolone.';
+	const emailCheck = await tcpClient.checkEmail(email);
+	if (emailCheck?.blacklisted) return emailCheck.reason === 'email' ? 'Niestety żądanie nie może zostać spełnione.' : 'Tymczasowe adresy e-mail są niedozwolone.';
 	return null;
 };
 
