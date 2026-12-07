@@ -7,6 +7,10 @@ const RG_TRUNCATION_BYTES = 140;
 const RG_MAX_NEIGHBORS = 2;
 const RG_CLI_REPLIES = new Set(['OK', 'Err']);
 const RG_SETTINGS_KEY = 'meshcore.regionGenerator.settings';
+// Ciasteczko współdzielone z flasherem (flasher.meshcorepolska.org), nazwa i format muszą być zgodne po obu stronach
+const RG_COOKIE_NAME = 'meshcore_regions';
+const RG_COOKIE_DOMAIN = 'meshcorepolska.org';
+const RG_COOKIE_MAX_AGE = 365 * 24 * 60 * 60;
 const RG_CUSTOM_SCOPE = '__custom__';
 const RG_PUBLIC_SECRET = '8b3387e9c5cdea6ac9e5edbaa115cd72';
 const RG_EXPORT_FILENAME = 'meshcore-polska.json';
@@ -447,10 +451,43 @@ const renderLocalRegions = (home, scope = '') => {
 	updateCustomRegionField();
 };
 
+const readSharedSettings = () => {
+	try {
+		const value = document.cookie.split('; ').find(entry => entry.startsWith(`${RG_COOKIE_NAME}=`))?.slice(RG_COOKIE_NAME.length + 1);
+		return value ? JSON.parse(decodeURIComponent(value)) : null;
+	} catch (err) {
+		console.warn('Nie udało się odczytać ciasteczka z regionami:', err);
+		return null;
+	}
+};
+
+const saveSharedSettings = () => {
+	const value = encodeURIComponent(JSON.stringify({
+		home: document.getElementById('rg-home').value,
+		city: getSelectedLocalScope(),
+		neighbors: getSelectedNeighbors(),
+	}));
+	const { hostname, protocol } = location;
+	const domain = hostname === RG_COOKIE_DOMAIN || hostname.endsWith(`.${RG_COOKIE_DOMAIN}`) ? `; Domain=${RG_COOKIE_DOMAIN}` : '';
+	document.cookie = `${RG_COOKIE_NAME}=${value}; Path=/; Max-Age=${RG_COOKIE_MAX_AGE}; SameSite=Lax${domain}${protocol === 'https:' ? '; Secure' : ''}`;
+};
+
+const readStoredSettings = () => {
+	try {
+		return JSON.parse(localStorage.getItem(RG_SETTINGS_KEY));
+	} catch (err) {
+		console.warn('Nie udało się odczytać ustawień:', err);
+		return null;
+	}
+};
+
 const loadSettings = () => {
 	try {
-		const settings = JSON.parse(localStorage.getItem(RG_SETTINGS_KEY));
-		if (!settings || typeof settings !== 'object' || Array.isArray(settings)) return null;
+		const stored = readStoredSettings();
+		const shared = readSharedSettings();
+		if (!stored && !shared) return null;
+
+		const settings = { ...stored, ...shared };
 
 		const home = typeof settings.home === 'string' && Object.hasOwn(regionData.voivodeships, settings.home)
 			? settings.home : Object.keys(regionData.voivodeships)[0];
@@ -632,6 +669,7 @@ const initGenerator = async () => {
 		limitNeighbors();
 		renderOutput();
 		saveSettings();
+		saveSharedSettings();
 	});
 	rgForm.addEventListener('submit', event => event.preventDefault());
 	document.getElementById('rg-export').addEventListener('click', downloadCompanionConfig);
