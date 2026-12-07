@@ -472,22 +472,20 @@ const saveSharedSettings = () => {
 	document.cookie = `${RG_COOKIE_NAME}=${value}; Path=/; Max-Age=${RG_COOKIE_MAX_AGE}; SameSite=Lax${domain}${protocol === 'https:' ? '; Secure' : ''}`;
 };
 
-const readStoredSettings = () => {
-	try {
-		return JSON.parse(localStorage.getItem(RG_SETTINGS_KEY));
-	} catch (err) {
-		console.warn('Nie udało się odczytać ustawień:', err);
-		return null;
-	}
-};
-
 const loadSettings = () => {
 	try {
-		const stored = readStoredSettings();
+		const stored = JSON.parse(localStorage.getItem(RG_SETTINGS_KEY));
 		const shared = readSharedSettings();
 		if (!stored && !shared) return null;
 
-		const settings = { ...stored, ...shared };
+		const settings = {
+			scenario: stored?.scenario,
+			firmware: stored?.firmware,
+			setDefault: stored?.setDefault,
+			home: shared?.home,
+			city: shared?.city,
+			neighbors: shared?.neighbors,
+		};
 
 		const home = typeof settings.home === 'string' && Object.hasOwn(regionData.voivodeships, settings.home)
 			? settings.home : Object.keys(regionData.voivodeships)[0];
@@ -511,10 +509,7 @@ const saveSettings = () => {
 	try {
 		localStorage.setItem(RG_SETTINGS_KEY, JSON.stringify({
 			scenario: getScenario(),
-			home: document.getElementById('rg-home').value,
 			firmware: document.getElementById('rg-fw').value,
-			city: getSelectedLocalScope(),
-			neighbors: getSelectedNeighbors(),
 			setDefault: document.getElementById('rg-default').checked,
 		}));
 	} catch (err) {
@@ -669,7 +664,7 @@ const initGenerator = async () => {
 		limitNeighbors();
 		renderOutput();
 		saveSettings();
-		saveSharedSettings();
+		if (event.target.closest('#rg-home, #rg-city, #rg-custom-scope, #rg-neighbors')) saveSharedSettings();
 	});
 	rgForm.addEventListener('submit', event => event.preventDefault());
 	document.getElementById('rg-export').addEventListener('click', downloadCompanionConfig);
