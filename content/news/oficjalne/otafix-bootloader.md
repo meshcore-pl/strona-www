@@ -51,6 +51,8 @@ Jeśli plik pokazuje: `Board-ID: nRF52840-SeeedXiaoSense-v1`, musisz zainstalowa
 ## 3. Pobierz bootloader OTAFIX
 Otwórz [MeshCore Flasher](https://flasher.meshcorepolska.org), wybierz swoje urządzenie, rolę **Repeater** i wersję firmware. Rozwiń menu **Pobierz** i wybierz plik bootloadera OTAFIX w formacie `update-*.uf2` przeznaczony dla swojego urządzenia.
 
+![Menu Pobierz we flasherze MeshCore Polska z plikiem bootloadera OTAFIX dla RAK4631](/images/screens/otafix-bootloader-pobieranie.jpg)
+
 Alternatywnie bootloader OTAFIX jest też dostępny na oficjalnej stronie.
 Wejdź na:
 [https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases)
