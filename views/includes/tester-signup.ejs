@@ -1,0 +1,34 @@
+<aside id="tester-banner" aria-label="Zamknięte testy alpha MeshCore Flashera" hidden>
+	<div id="tester-banner__text">
+		<strong>Zamknięte testy alpha MeshCore Flashera</strong>
+		<span>Szukamy testerów MeshCore Flashera na Androida. Wgrywaj i aktualizuj firmware MeshCore bezpośrednio z telefonu przez USB-C, Bluetooth lub Wi-Fi, również bez dostępu do internetu.</span>
+	</div>
+	<div id="tester-banner__actions">
+		<button type="button" class="btn btn--secondary btn--sm" id="tester-dismiss">Nie teraz</button>
+		<button type="button" class="btn btn--primary btn--sm" id="tester-join">Dołącz do testów</button>
+	</div>
+</aside>
+
+<dialog id="tester-dialog" aria-labelledby="tester-title" data-url="<%= testerSignup.url %>" data-sitekey="<%= testerSignup.sitekey %>">
+	<button type="button" class="btn btn--secondary btn--sm" id="tester-close" aria-label="Zamknij">&times;</button>
+	<h2 id="tester-title">Zostań testerem MeshCore Flashera</h2>
+	<p>MeshCore Flasher to aplikacja na Androida, która pozwala wgrywać i aktualizować firmware MeshCore na urządzeniach opartych na układach ESP32 i nRF52. Aplikacja obsługuje wgrywanie firmware przez USB-C oraz aktualizacje bezprzewodowe (OTA) przez Bluetooth Low Energy w przypadku nRF52 i Wi-Fi w przypadku ESP32. Pobrane pliki firmware są przechowywane lokalnie w telefonie, dzięki czemu możesz z nich korzystać również bez połączenia z internetem. Aplikacja jest obecnie w fazie alpha. Abyśmy mogli udostępnić ją publicznie w Google Play, musimy przeprowadzić 14-dniowe testy zamknięte z udziałem co najmniej 12 testerów.</p>
+	<h3>Jak dołączyć do testów?</h3>
+	<p>Podaj adres e-mail konta Google, z którego korzystasz w sklepie Google Play. Dodamy Cię do listy testerów i wyślemy link umożliwiający instalację aplikacji. Wystarczy uczestniczyć w testach przez 14 dni i co jakiś czas korzystać z aplikacji. Szczególnie zależy nam na sprawdzeniu jej działania na różnych modelach urządzeń. Każda opinia jest dla nas cenna. Jeśli napotkasz problem lub masz pomysł na usprawnienie aplikacji, daj nam znać.</p>
+	<form id="tester-form" novalidate>
+		<div id="tester-fields">
+			<label for="tester-email">Adres e-mail konta Google</label>
+			<input type="email" class="form-control" id="tester-email" name="email" autocomplete="email" maxlength="254" required placeholder="twoj.adres@gmail.com">
+			<label id="tester-consent-row">
+				<input type="checkbox" id="tester-consent" required>
+				<span>Wyrażam zgodę na przetwarzanie mojego adresu e-mail w celu umożliwienia mi udziału w testach zamkniętych oraz kontaktu w ich sprawie. Mój adres e-mail zostanie usunięty po zakończeniu testów. W każdej chwili mogę wycofać zgodę i poprosić o usunięcie adresu.</span>
+			</label>
+		</div>
+		<div id="tester-captcha" hidden></div>
+		<p id="tester-status" role="status" aria-live="polite" hidden></p>
+		<div class="actions">
+			<button type="button" class="btn btn--secondary" id="tester-done" hidden>Zamknij</button>
+			<button type="submit" class="btn btn--primary" id="tester-submit">Zapisz się do testów</button>
+		</div>
+	</form>
+</dialog>

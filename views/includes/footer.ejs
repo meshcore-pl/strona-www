@@ -47,6 +47,11 @@
 	<script type="module" src="/js/chatgpt-notice.js"></script>
 <% } %>
 
+<% if (locals.testerSignup) { %>
+	<%- include('./tester-signup.ejs') %>
+	<script type="module" src="/js/tester-signup.js"></script>
+<% } %>
+
 <script type="module" src="/js/haptics.js"></script>
 <script type="module" src="/js/nav.js"></script>
 <template id="sw-messages" data-offline="Połączenie z internetem zostało zerwane. Zapisane podstrony możesz nadal otwierać offline." data-online="Połączenie zostało przywrócone."></template>
