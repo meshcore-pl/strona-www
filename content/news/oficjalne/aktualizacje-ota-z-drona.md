@@ -47,7 +47,7 @@ Firmware pobierzesz ze [strony wydań projektu](https://github.com/recrof/xiao_n
    - `T114` dla Heltec T114
    - `ProMicro | PROM` dla płytek opartych o FakeTec / Promicro
 10. (opcjonalnie) ustaw dowolne parametry konfiguracji, ale wartości domyślne są już dobrze dobrane
-11. [Pobierz](https://flasher.meshcore.io/) i skopiuj plik **zip** z firmware, który chcesz wgrać na swój repeater
+11. [Pobierz](https://flasher.meshcorepolska.org) i skopiuj plik **zip** z firmware, który chcesz wgrać na swój repeater
 12. Zdecyduj, jak chcesz zasilić płytkę Xiao... polecam przylutować przewody baterii do [padów baterii](https://files.seeedstudio.com/wiki/XIAO-BLE/XIAO_nRF52840_back_pinout.png), ale możesz też improwizować z zasilaniem USB, jeśli wolisz
 13. Przymocuj Xiao do drona, wyślij komendę `start ota` do swojego repeatera i upewnij się, że Xiao mruga na niebiesko - to oznacza, że jest gotowy do flashowania Twojego repeatera
 14. Podleć jak najbliżej celu - transfer rozpocznie się, gdy tylko aktualizator wykryje `ble_name` z minimalnym (lub lepszym) `rssi`

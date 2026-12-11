@@ -13,10 +13,8 @@ tags: [Poradnik, Oprogramowanie]
 Aktualizacja firmware Twoich repeaterów lub room serwerów jest bardzo prosta dla węzłów opartych o ESP32.
 
 ## 1. Pobierz nowy plik .bin
-Wejdź na [webflasher](https://flasher.meshcore.io), znajdź swoje urządzenie, wybierz rolę Repeater lub Room Server, a następnie najnowszą wersję.
-W prawym dolnym rogu kliknij przycisk **Download**, a następnie wybierz drugi plik .bin (czyli _nie_ merged.bin!).
-
-![Pobieranie pliku .bin z webflashera](https://blog.meshcore.io/assets/images/2026/04/01/flasher-download.jpeg)
+Wejdź na [webflasher](https://flasher.meshcorepolska.org), znajdź swoje urządzenie, wybierz rolę repeatera lub room serwera, a następnie najnowszą wersję.
+Rozwiń menu **Pobierz** i wybierz plik `.bin` przeznaczony do aktualizacji OTA. Nazwa pliku nie może kończyć się na `-merged.bin`.
 
 Alternatywnie, wejdź na stronę [wydań na GitHubie](https://github.com/meshcore-dev/MeshCore/releases) i znajdź odpowiedni plik, np. [Heltec V3 Repeater](https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.14.1/Heltec_v3_repeater-v1.14.1-467959c.bin).
 

@@ -49,14 +49,7 @@ Ten plik zawiera informacje o aktualnym bootloaderze.
 Jeśli plik pokazuje: `Board-ID: nRF52840-SeeedXiaoSense-v1`, musisz zainstalować wariant ***SENSE***.
 
 ## 3. Pobierz bootloader OTAFIX
-Bootloader OTAFIX możesz teraz pobrać bezpośrednio ze strony MeshCore Flasher!
-Wejdź na [https://flasher.meshcore.io](https://flasher.meshcore.io)
-
-- Wybierz swoje urządzenie
-- Wybierz **Repeater**
-- Link do pobrania bootloadera OTAFIX pojawi się w wyróżnionym banerze, plik będzie nazywał się `update-xxxx.uf2`
-
-![Baner pobierania bootloadera OTAFIX we flasherze](https://blog.meshcore.io/assets/images/2026/04/06/flasher_banner_grab.webp)
+Otwórz [MeshCore Flasher](https://flasher.meshcorepolska.org), wybierz swoje urządzenie, rolę **Repeater** i wersję firmware. Rozwiń menu **Pobierz** i wybierz plik bootloadera OTAFIX w formacie `update-*.uf2` przeznaczony dla swojego urządzenia.
 
 Alternatywnie bootloader OTAFIX jest też dostępny na oficjalnej stronie.
 Wejdź na:

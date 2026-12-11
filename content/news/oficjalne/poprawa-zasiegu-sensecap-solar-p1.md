@@ -81,12 +81,12 @@ Przed demontażem lub obsługą złączy SMA wyłącz zasilanie węzła. Przed u
 ![Budowa wewnętrzna Solar Node P1-Pro](https://blog.meshcore.io/assets/images/2026/10/20/image-3.png)
 
 ## Aktualizacja firmware Solar Node P1-Pro
-Firmware zaktualizujesz łatwo przez [MeshCore Flasher](https://flasher.meshcore.io/seeed-studio-sensecap-solar-node-p1/repeater/), wykonując poniższe kroki:
+Aby zaktualizować firmware:
 
 1. Podłącz SenseCAP do komputera przez port USB-C.
-2. Otwórz stronę [MeshCore Flasher](https://flasher.meshcore.io) i wybierz pozycję urządzenia SenseCAP Solar.
-3. Wejdź w tryb DFU i zamontuj urządzenie jako dysk wymienny.
-4. Wybierz najnowszą wersję firmware MeshCore i wgraj ją.
+2. Otwórz [SenseCAP Solar Node P1 w MeshCore Flasher](https://flasher.meshcorepolska.org/seeed-seeed-studio-sensecap-solar-node-p1/repeater) i wybierz najnowszą wersję dla roli **Repeater**.
+3. Wejdź w tryb DFU i poczekaj, aż urządzenie pojawi się jako dysk wymienny.
+4. Z menu **Pobierz** wybierz plik firmware repeatera z rozszerzeniem `.uf2` i skopiuj go na dysk urządzenia.
 5. Po zakończeniu aktualizacji połącz się z urządzeniem przez USB i użyj [config.meshcore.io](https://config.meshcore.io), aby ustawić lokalizację, region radiowy, hasła admina/gościa oraz ustawienia zasilania.
 
 > [!NOTE]

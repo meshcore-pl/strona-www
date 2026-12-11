@@ -7,7 +7,7 @@ const getLinks = domain => [
 	{ label: 'Aktualności', url: `${domain}/aktualnosci` },
 	{ label: 'Generator regionów', url: `${domain}/generator-regionow` },
 	{ label: 'Mapa węzłów', url: 'https://mapa.meshcorepolska.org' },
-	{ label: 'Flasher', url: 'https://flasher.meshcore.io' },
+	{ label: 'Flasher', url: 'https://flasher.meshcorepolska.org' },
 	{ label: 'Serwer Discord', url: `${domain}/discord` },
 ];
 

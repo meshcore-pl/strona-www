@@ -13,7 +13,7 @@ tags: [Lista zmian, Oprogramowanie]
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
 3 grudnia 2026 r. ukazała się wersja **v1.19.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
+Na stronie [flasher.meshcorepolska.org](https://flasher.meshcorepolska.org) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Repeatery mogą automatycznie wysyłać telemetrię w trybie push ([#3892](https://github.com/meshcore-dev/MeshCore/pull/3892))

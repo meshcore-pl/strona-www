@@ -17,6 +17,6 @@ Jeśli masz już zainstalowaną wersję 2.2, aktualizacja nie jest konieczna. No
 Pełny changelog: [porównanie 2.2 → 2.3](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/compare/0.9.2-OTAFIX2.2-BP1.3...0.9.2-OTAFIX2.3-BP1.4)
 
 ## Pobieranie
-Bootloader pobierzesz bezpośrednio z [MeshCore Flasher](https://flasher.meshcore.io) albo z [repozytorium na GitHubie](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases/tag/0.9.2-OTAFIX2.3-BP1.4).
+Bootloader pobierzesz bezpośrednio z [MeshCore Flasher](https://flasher.meshcorepolska.org) albo z [repozytorium na GitHubie](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases/tag/0.9.2-OTAFIX2.3-BP1.4).
 
 Instrukcję instalacji krok po kroku znajdziesz w dokumencie [Instalacja bootloadera OTAFix](https://meshcorepolska.org/aktualnosci/poradnik/otafix-bootloader).

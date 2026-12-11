@@ -13,7 +13,7 @@ tags: [Lista zmian, Oprogramowanie]
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
 20 marca 2026 r. ukazała się wersja **v1.14.1** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
+Na stronie [flasher.meshcorepolska.org](https://flasher.meshcorepolska.org) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Lista zmian
 - Dodano obsługę GPS dla SenseCAP Solar P1 ([#1589](https://github.com/meshcore-dev/MeshCore/pull/1589))

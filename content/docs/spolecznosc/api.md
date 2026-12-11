@@ -161,7 +161,7 @@ Przykładowe żądanie to `GET /nodes?voivodeship=zp,wlkp&type=repeater&days=7&l
 }
 ```
 
-Pole `type` przyjmuje wartości `1` (client), `2` (repeater), `3` (room server) i `4` (sensor). Pola `last_advert` i `last_modified` zawierają odpowiednio czas ostatniego advertu i ostatniej aktualizacji wpisu, w sekundach od początku epoki Unix. Jeśli dane nie są dostępne, serwer zwraca `503`.
+Pole `type` przyjmuje wartości `1` (client), `2` (repeater), `3` (room serwer) i `4` (sensor). Pola `last_advert` i `last_modified` zawierają odpowiednio czas ostatniego advertu i ostatniej aktualizacji wpisu, w sekundach od początku epoki Unix. Jeśli dane nie są dostępne, serwer zwraca `503`.
 
 
 ## Statystyki sieci

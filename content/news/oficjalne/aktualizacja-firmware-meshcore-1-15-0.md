@@ -13,7 +13,7 @@ tags: [Lista zmian, Oprogramowanie]
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
 19 kwietnia 2026 r. ukazała się wersja **v1.15.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
+Na stronie [flasher.meshcorepolska.org](https://flasher.meshcorepolska.org) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Lista zmian
 - Obsługa domyślnego zakresu (Default Scope)

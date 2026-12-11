@@ -15,7 +15,7 @@ Dodałem obsługę kafelków mapy dla [Heltec V4 Expansion Kit](https://heltec.o
 ![Ripple na Heltec V4 z kafelkami mapy](https://blog.meshcore.io/assets/images/2026/04/05/HeltecV4-preview.png)
 
 ## Pobieranie
-Firmware pobierzesz i zainstalujesz w jednym kroku, korzystając z tego [bezpośredniego linku](https://flasher.meshcore.io/ripple-heltec-v4-expansion-kit-touch/) do celu w MeshCore Flasher.
+Otwórz [Heltec V4 Expansion Kit (Touch) w MeshCore Flasher](https://flasher.meshcorepolska.org/ripple-heltec-heltec-v4-expansion-kit-touch), aby pobrać lub zainstalować firmware. Do obsługi kafelków mapy wybierz wariant **Ripple GUI: LittleFS**.
 
 > [!NOTE]
 > Istnieją teraz dwa warianty firmware: jeden dla dotychczasowych użytkowników, którzy nie potrzebują obsługi kafelków mapy, oraz nowy wariant „LittleFS” z obsługą kafelków mapy.

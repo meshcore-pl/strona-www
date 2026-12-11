@@ -13,12 +13,12 @@ tags: [Lista zmian, Oprogramowanie]
 ![MeshCore Firmware](https://blog.meshcore.io/assets/images/firmware_release.jpg)
 
 9 sierpnia 2026 r. ukazała się wersja **v1.17.0** oprogramowania MeshCore.
-Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
+Na stronie [flasher.meshcorepolska.org](https://flasher.meshcorepolska.org) możesz zainstalować oprogramowanie na swoim urządzeniu lub zaktualizować je do nowszej wersji.
 
 ## Nowe funkcje
 - Companion - dodano temperaturę MCU do telemetrii sensorów ([#2987](https://github.com/meshcore-dev/MeshCore/pull/2987))
 - Dodano obsługę radia LR2021 (a wraz z nią Meshnology W12) ([#3115](https://github.com/meshcore-dev/MeshCore/pull/3115))
-- Nowa komenda CLI room servera `room.post` (do publikowania własnych postów przez serwer) ([#2688](https://github.com/meshcore-dev/MeshCore/pull/2688))
+- Nowa komenda CLI room serwera `room.post` (do publikowania własnych postów przez serwer) ([#2688](https://github.com/meshcore-dev/MeshCore/pull/2688))
 - Wyłączanie zasilania repeatera przy długim przytrzymaniu przycisku ([#2883](https://github.com/meshcore-dev/MeshCore/pull/2883))
 - Nowa komenda CLI `set cad on/off` ([#1727](https://github.com/meshcore-dev/MeshCore/pull/1727))
 - Płytki ESP obsługują teraz komendę CLI `get pwrmgt.bootreason` ([#2765](https://github.com/meshcore-dev/MeshCore/pull/2765))
@@ -30,7 +30,7 @@ Na stronie [flasher.meshcore.io](https://flasher.meshcore.io) możesz zainstalow
 - Płytki nRF52 korzystają teraz ze sprzętowej kryptografii CC310 ([#2824](https://github.com/meshcore-dev/MeshCore/pull/2824))
 - Konfiguracja przechowywana teraz w formacie JSON (wszystkie firmware) ([#2982](https://github.com/meshcore-dev/MeshCore/pull/2982))
 - Nowy schemat kolorów w interfejsie companiona ([#3034](https://github.com/meshcore-dev/MeshCore/pull/3034))
-- Room server obsługuje teraz podbite wzmocnienie odbioru (rx boosted gain) ([#3023](https://github.com/meshcore-dev/MeshCore/pull/3023))
+- Room serwer obsługuje teraz podbite wzmocnienie odbioru (rx boosted gain) ([#3023](https://github.com/meshcore-dev/MeshCore/pull/3023))
 - Szybszy sterownik wyświetlacza ST7735 (Heltec T096, Wireless Tracker i inne) ([#2951](https://github.com/meshcore-dev/MeshCore/pull/2951))
 - Oszczędności poboru mocy w trybie hibernacji/wyłączenia ([#2895](https://github.com/meshcore-dev/MeshCore/pull/2895))
 

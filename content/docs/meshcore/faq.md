@@ -11,13 +11,13 @@ createdAt: 27.11.2026
 
 Nie. MeshCore i Meshtastic to dwa osobne projekty, które wykorzystują LoRa do komunikacji radiowej bez internetu. Każdy używa własnego protokołu, czyli własnego formatu i zasad przesyłania pakietów. Dlatego urządzenia z MeshCore i Meshtastic nie mogą bezpośrednio wymieniać wiadomości ani przekazywać ich dalej między tymi sieciami, nawet przy identycznych ustawieniach radia. [Format pakietów MeshCore](https://docs.meshcorepolska.org/packet-format) · [Protokół Meshtastic](https://meshtastic.org/docs/overview/mesh-algo/)
 
-Ten sam sprzęt często może jednak działać z jednym albo drugim oprogramowaniem. Nie oznacza to obsługi obu sieci jednocześnie. Jeśli Twój model jest obsługiwany przez [flasher MeshCore](https://flasher.meshcore.io), możesz zastąpić Meshtastic oprogramowaniem MeshCore i dołączyć do sieci MeshCore.
+Ten sam sprzęt często może jednak działać z jednym albo drugim oprogramowaniem. Nie oznacza to obsługi obu sieci jednocześnie. Jeśli Twój model jest obsługiwany przez [flasher MeshCore](https://flasher.meshcorepolska.org), możesz zastąpić Meshtastic oprogramowaniem MeshCore i dołączyć do sieci MeshCore.
 
 ## Czy do korzystania z MeshCore potrzebuję pozwolenia radiowego lub internetu?
 
 Nie. W Polsce na presecie **EU/UK Narrow** możesz nadawać bez pozwolenia radiowego, jeśli używasz urządzenia klasy 1 i przestrzegasz warunków dla pasma `869,40-869,65 MHz`. Maksymalna moc to `500 mW ERP`, z uwzględnieniem zysku anteny. W polskiej sieci MeshCore stosujemy limit czasu nadawania (duty cycle) do `10%`, czyli maksymalnie 6 minut nadawania na godzinę. Szczegóły znajdziesz w sekcji [Legalność i duty cycle](/dokumentacja/meshcore/wprowadzenie#legalnosc-i-duty-cycle).
 
-Wiadomości są przesyłane drogą radiową, bez internetu i sieci komórkowej. Internet przyda się do pobrania aplikacji, wgrania oprogramowania przez [flasher](https://flasher.meshcore.io) czy przeglądania [mapy węzłów](https://mapa.meshcorepolska.org).
+Wiadomości są przesyłane drogą radiową, bez internetu i sieci komórkowej. Internet przyda się do pobrania aplikacji, wgrania oprogramowania przez [flasher](https://flasher.meshcorepolska.org) czy przeglądania [mapy węzłów](https://mapa.meshcorepolska.org).
 
 ## Czy to faktycznie sieć kryzysowa?
 
@@ -83,7 +83,7 @@ Najlepiej weź sprawdzony kabel, przez który udało Ci się już przesłać pli
    - **nRF52 z bootloaderem UF2:** na wielu płytkach wystarczy szybko nacisnąć `RST` dwa razy, aby w systemie pojawił się dysk USB.
    - **SenseCAP T1000-E:** przytrzymaj przycisk urządzenia. Cały czas trzymając przycisk, podłącz kabel USB, odłącz go i od razu podłącz ponownie. [Instrukcja Seeed Studio](https://wiki.seeedstudio.com/sensecap_t1000_e_meshcore/)
 
-Otwórz [flasher MeshCore](https://flasher.meshcore.io) w Chrome lub Edge. Jeśli system wykrywa port szeregowy, ale flasher nie może się z nim połączyć, zamknij programy, które mogą go używać.
+Otwórz [flasher MeshCore](https://flasher.meshcorepolska.org) w Chrome lub Edge. Jeśli system wykrywa port szeregowy, ale flasher nie może się z nim połączyć, zamknij programy, które mogą go używać.
 
 ## Jakie ustawienia radiowe wybrać w Polsce?
 

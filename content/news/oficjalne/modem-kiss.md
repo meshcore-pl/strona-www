@@ -57,7 +57,7 @@ Czego brakuje: trasowania, przekazywania (repeat), czatu, room serwera. To wszys
 ## Flashowanie
 Flashowanie wygląda dokładnie tak samo jak w przypadku każdej innej roli.
 
-1. Wejdź na [flasher.meshcore.io](https://flasher.meshcore.io)
+1. Wejdź na [flasher.meshcorepolska.org](https://flasher.meshcorepolska.org)
 2. Wybierz swoją płytkę
 3. Wybierz rolę KISS Radio Modem
 4. Flashuj
@@ -70,7 +70,7 @@ To właśnie krok 5. wymaga prawdziwej pracy. Na niemal każdej płytce ten port
 Osoby, które nie chcą pisać obsługi strony szeregowej od zera, mogą sięgnąć po gotowe rozwiązanie w OpenHop. Dla chcących zrobić to samodzielnie, dokumentacja [protokołu modemu KISS](https://docs.meshcore.io/kiss_modem_protocol) opisuje stronę szeregową, a strona [formatu pakietów](https://docs.meshcore.io/packet_format) - zawartość samych ramek.
 
 ## Od czego zacząć
-- Flasher: [https://flasher.meshcore.io](https://flasher.meshcore.io)
+- Flasher: [https://flasher.meshcorepolska.org](https://flasher.meshcorepolska.org)
 - Dokumentacja protokołu: [https://docs.meshcore.io/kiss_modem_protocol](https://docs.meshcore.io/kiss_modem_protocol)
 - Format pakietów: [https://docs.meshcore.io/packet_format](https://docs.meshcore.io/packet_format)
 - OpenHop: [https://github.com/openhop-dev/openhop_repeater](https://github.com/openhop-dev/openhop_repeater)

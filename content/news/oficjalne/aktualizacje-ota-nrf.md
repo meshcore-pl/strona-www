@@ -13,10 +13,8 @@ tags: [Poradnik, Oprogramowanie]
 Aktualizacja firmware Twoich repeaterów lub room serwerów jest bardzo prosta dla węzłów opartych o nRF.
 
 ## 1. Pobierz nowy plik .zip
-Wejdź na [webflasher](https://flasher.meshcore.io), znajdź swoje urządzenie, wybierz rolę Repeater lub Room Server, a następnie najnowszą wersję.
-W prawym dolnym rogu kliknij przycisk **Download**, a następnie wybierz plik .zip.
-
-![Pobieranie pliku .zip z webflashera](https://blog.meshcore.io/assets/images/2026/04/02/nRF-zip-download.png)
+Wejdź na [webflasher](https://flasher.meshcorepolska.org), znajdź swoje urządzenie, wybierz rolę repeatera lub room serwera, a następnie najnowszą wersję.
+Rozwiń menu **Pobierz** i wybierz plik `.zip` do aktualizacji przez Bluetooth.
 
 Alternatywnie, wejdź na stronę [wydań na GitHubie](https://github.com/meshcore-dev/MeshCore/releases) i znajdź odpowiedni plik, np. [T114 Repeater](https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.14.1/Heltec_t114_repeater-v1.14.1-467959c.zip).
 

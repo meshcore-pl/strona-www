@@ -12,7 +12,7 @@ tags: [Społeczność]
 # Dlaczego zespół MeshCore przeniósł się na meshcore.io
 Od samego początku zespół deweloperski MeshCore ciężko pracował nad budową MeshCore.
 
-Wydaliśmy ponad 85 wersji firmware Companion, Repeater i Room Server dla MeshCore, z obsługą ponad 75 wariantów sprzętu.
+Wydaliśmy ponad 85 wersji firmware MeshCore dla companionów, repeaterów i room serwerów, z obsługą ponad 75 wariantów sprzętu.
 Wszystko to zostało ręcznie napisane przez ludzi.
 
 Zawsze podchodziliśmy nieufnie do kodu generowanego przez AI, ale uważaliśmy, że każdy ma prawo robić to, na co ma ochotę, eksperymentować itd.
