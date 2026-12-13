@@ -3,7 +3,7 @@ title: Presety EU/UK Narrow - konfiguracja radia
 description: Zalecany preset EU/UK Narrow dla sieci MeshCore w Polsce - ustawienia radia, interwały advertów, podwójne potwierdzenia i oznaczenia repeaterów off-grid.
 canonical: /dokumentacja/meshcore/aktualne-presety
 createdAt: 25.07.2026
-updatedAt: 5.11.2026
+updatedAt: 13.12.2026
 ---
 
 # Presety i konfiguracja radia w sieci MeshCore {toc: Presety i konfiguracja}
@@ -42,13 +42,12 @@ Oba warianty są ze sobą kompatybilne - urządzenie na `CR8` bez problemu nawi�
 
 
 ## Oznaczenia repeaterów
-Masz solidny repeater zamontowany na stałe, który działa niezależnie od sieci energetycznej dzięki panelowi słonecznemu i akumulatorowi?
-Na końcu jego nazwy dodaj dopisek `SOL`, np. `KOL Podczele SOL`. Unikaj używania emoji, ponieważ mogą być nieprawidłowo wyświetlane na ekranach niektórych urządzeń.
-Dzięki temu każdy będzie mógł łatwo sprawdzić na mapie, które repeatery mogą działać również podczas lokalnej awarii zasilania.
+Jeśli Twój repeater jest zamontowany na stałe i działa całkowicie niezależnie od sieci energetycznej dzięki panelowi słonecznemu i akumulatorowi, dodaj na końcu jego nazwy dopisek `SOL`, np. `KOL Podczele SOL`.
 
-Więcej przykładów znajdziesz w FAQ w sekcji [Jak nazwać swój repeater?](/dokumentacja/meshcore/faq#jak-nazwac-swoj-repeater).
+Dawniej stosowaliśmy oznaczenia w postaci gwiazdki (`*`) lub emoji słońca (☀️). Obecnie odradzamy ich stosowanie ze względu na ograniczenia dotyczące znaków specjalnych w interfejsach konfiguracyjnych oraz niepełną obsługę emoji przez niektóre urządzenia typu standalone (samodzielne urządzenia z własnym ekranem i interfejsem użytkownika, umożliwiające korzystanie z MeshCore bez smartfona lub komputera, np. LilyGO T-Deck Plus).
+Jednolite oznaczenie `SOL` jest czytelne, nie powoduje problemów z wyświetlaniem i pozwala łatwo zidentyfikować na mapie repeatery, które mogą działać również podczas awarii sieci energetycznej.
 
-
+Więcej przykładów oraz zasad nazewnictwa znajdziesz w FAQ w sekcji [Jak nazwać swój repeater?](/dokumentacja/meshcore/faq#jak-nazwac-swoj-repeater).
 ## Higiena sieci
 
 ### Rozgłoszenia (adverty)

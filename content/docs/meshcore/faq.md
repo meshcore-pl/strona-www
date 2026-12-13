@@ -2,7 +2,7 @@
 title: Najczęściej zadawane pytania
 description: Odpowiedzi na najczęstsze pytania o MeshCore, urządzenia, konfigurację i korzystanie z sieci.
 canonical: /dokumentacja/meshcore/faq
-createdAt: 27.11.2026
+createdAt: 13.12.2026
 ---
 
 # Najczęściej zadawane pytania
@@ -128,13 +128,14 @@ Zwróć uwagę na status widoczny pod wysłaną wiadomością:
 - **Odebrano: 1 repeater** - companion odebrał jedną retransmisję wysłanej wiadomości.
 - **Odebrano: 3 repeatery** - companion usłyszał trzy retransmisje. Mogły pochodzić z różnych tras lub z kolejnych repeaterów na tej samej trasie.
 
-[Odpowiedź od innego użytkownika](#co-oznacza-odpowiedz-np-kolobrzeg-4h) potwierdzi, że wiadomość do niego dotarła.
+[Odpowiedź od innego użytkownika](#ktos-mi-odpowiedzial-np-kolobrzeg-4h-co-to-oznacza) potwierdzi, że wiadomość do niego dotarła.
 
 Brak odebranych retransmisji nie musi oznaczać całkowitego braku zasięgu. Powtórz test w kilku miejscach, np. przy oknie, na zewnątrz lub na wyższej kondygnacji budynku. Nawet niewielka zmiana położenia [anteny](/dokumentacja/meshcore/anteny) może poprawić łączność.
 
-## Co oznacza odpowiedź np. "Kołobrzeg 4h"?
+## Ktoś mi odpowiedział np. "Kołobrzeg 4h". Co to oznacza?
 
-Taka odpowiedź oznacza, że Twoja wiadomość dotarła do odbiorcy w Kołobrzegu po czterech retransmisjach. Skrót `4h` pochodzi od angielskiego "4 hops" (cztery przeskoki). Litera `h` oznacza tutaj przeskoki, a nie godziny.
+Taka odpowiedź oznacza, że Twoja wiadomość dotarła do odbiorcy w Kołobrzegu po czterech retransmisjach przez repeatery. Skrót `4h` pochodzi od angielskiego "4 hops" (cztery przeskoki). Litera `h` oznacza więc liczbę przeskoków, a nie godziny.
+
 
 ## Dlaczego nikt mi nie odpowiada?
 
@@ -167,11 +168,13 @@ Po wyłączeniu lub restarcie companiona przepadają wiadomości, których aplik
 
 ## Czy MeshCore obsługuje przesyłanie zdjęć, plików i głosu?
 
-Standardowa aplikacja MeshCore (autorstwa Liama Cottle'a) służy przede wszystkim do przesyłania krótkich wiadomości tekstowych. LoRa pozwala uzyskać duży zasięg przy niewielkim poborze energii, ale kosztem bardzo niskiej przepustowości.
+Standardowa aplikacja MeshCore (autorstwa Liama Cottle'a) służy przede wszystkim do przesyłania krótkich wiadomości tekstowych. Technologia LoRa zapewnia duży zasięg przy niewielkim poborze energii, jednak kosztem bardzo niskiej przepustowości.
 
-Istnieją alternatywne aplikacje i eksperymentalne rozwiązania umożliwiające przesyłanie mocno skompresowanych obrazów (w bardzo słabej jakości) czy krótkich nagrań głosowych. Przesłanie takich danych wymaga jednak znacznie dłuższego łącznego czasu nadawania niż wysłanie zwykłej wiadomości tekstowej. Zwiększa to czas zajęcia pasma, ryzyko kolizji pakietów i obciążenie repeaterów. Zobacz [porównanie czasu nadawania pakietów wraz z nagraniem SDR](/dokumentacja/meshcore/wprowadzenie#czy-10-duty-cycle-nie-ogranicza-za-bardzo-sieci).
+Istnieją alternatywne aplikacje i eksperymentalne rozwiązania umożliwiające przesyłanie silnie skompresowanych obrazów o bardzo niskiej jakości czy krótkich nagrań głosowych. Transmisja takich danych wymaga jednak wysłania wielu pakietów, co znacząco wydłuża łączny czas nadawania w porównaniu ze zwykłą wiadomością tekstową. Prowadzi to do zwiększonego zajęcia kanału radiowego, większego ryzyka kolizji pakietów oraz dodatkowego obciążenia repeaterów, negatywnie wpływając na funkcjonowanie całej sieci.
 
-Zdecydowanie odradzamy korzystanie z takich rozwiązań.
+Zobacz [porównanie czasu nadawania pakietów wraz z nagraniem SDR](/dokumentacja/meshcore/wprowadzenie#czy-10-duty-cycle-nie-ogranicza-za-bardzo-sieci).
+
+Zdecydowanie odradzamy korzystanie z takich rozwiązań w publicznych sieciach MeshCore, nawet w celach testowych czy rozrywkowych.
 
 ## Czy potrzebuję własnego repeatera?
 
@@ -183,22 +186,28 @@ Własny repeater warto uruchomić tam, gdzie poprawi lokalną łączność, rozs
 
 Skorzystaj z [generatora nazw](/generator-nazw). Wyszukasz w nim skrót swojej miejscowości, dodasz wyróżnik i skopiujesz gotową nazwę lub komendę `set name`.
 
-Nazwa zaczyna się od **skrótu miejscowości** (np. `GDN`). Po spacji dodaj wyróżnik, np. nazwę dzielnicy, pobliskiej miejscowości, punktu orientacyjnego albo swój znak wywoławczy (jeśli go posiadasz). Dopiski `Repeater` i `RPT` możesz pominąć, gdyż są zbędne.
+Nazwa powinna zaczynać się od **skrótu miejscowości** (np. `GDN`). Po spacji dodaj wyróżnik, np. nazwę dzielnicy, pobliskiej miejscowości, punktu orientacyjnego lub swój znak wywoławczy (jeśli go posiadasz). Dopiski `Repeater` i `RPT` są zbędne, ponieważ typ urządzenia jest rozgłaszany w advercie, dzięki czemu aplikacja wie, że jest to repeater. Takie dopiski nie wnoszą dodatkowych informacji i niepotrzebnie zajmują ograniczone miejsce przeznaczone na nazwę.
 
-Jako skrótu użyj trzyznakowego kodu z międzynarodowego wykazu [UN/LOCODE](https://unlocode.unece.org/directory/locodes/?country=PL). Listę dla swojego regionu znajdziesz też na [stronie województwa](/wojewodztwa). Jeśli Twojej miejscowości nie ma w wykazie, wystarczy skrót jej nazwy, który każdy zrozumie.
+Jako skrótu użyj trzyznakowego kodu z międzynarodowego wykazu [UN/LOCODE](https://unlocode.unece.org/directory/locodes/?country=PL). Listę dla swojego regionu znajdziesz również na [stronie województwa](/wojewodztwa). Jeśli Twojej miejscowości nie ma w wykazie, użyj krótkiego i łatwego do rozpoznania skrótu jej nazwy.
 
 | Przykładowa nazwa | Co oznacza |
 | --- | --- |
 | `GDN Oliwa` | Repeater w gdańskiej Oliwie. |
 | `KRK SQ9XYZ` | Repeater w Krakowie oznaczony znakiem wywoławczym operatora. |
 | `GDN Wrzeszcz N` | Repeater we Wrzeszczu z anteną skierowaną na północ. |
-| `KOL Podczele SOL` | Repeater w kołobrzeskim Podczelu zamontowany na stałe i zasilany niezależnie od sieci energetycznej. |
+| `KOL Podczele SW SOL` | Repeater w kołobrzeskim Podczelu, z anteną skierowaną na południowy zachód, zamontowany na stałe i zasilany niezależnie od sieci energetycznej. |
 
 Jeśli antena repeatera jest skierowana w konkretną stronę, możesz dopisać po wyróżniku skrót kierunku, np. `N` (północ).
 
-Zadbaj, by nazwa była krótka. Jeśli repeater rozgłasza swoją lokalizację, w advercie mieszczą się 23 bajty nazwy, a bez lokalizacji 31. Polskie litery zajmują po 2 bajty. Komenda `set name` nie przyjmuje znaków `[ ] \ : , ? *`.
+Zadbaj o to, aby nazwa była krótka i czytelna. Jeśli repeater rozgłasza swoją lokalizację, w advercie mieszczą się 23 bajty nazwy, a bez lokalizacji 31 bajtów. Pamiętaj, że polskie znaki diakrytyczne zajmują po 2 bajty, a emoji mogą zajmować jeszcze więcej.
 
-Dopisek `SOL` na końcu nazwy oznacza stałą instalację z panelem słonecznym i akumulatorem, która działa niezależnie od sieci energetycznej. Nie zastępuj go emoji, bo mogą się źle wyświetlać na ekranach niektórych urządzeń. Zobacz też: [oznaczenia repeaterów](/dokumentacja/meshcore/aktualne-presety#oznaczenia-repeaterow).
+Zalecamy stosowanie podstawowych liter alfabetu łacińskiego, cyfr i spacji. Unikaj znaków specjalnych oraz emoji. Komenda CLI `set name` nie przyjmuje znaków `[ ] \ : , ? *`. Ograniczenia dotyczące znaków specjalnych występują również w aplikacji MeshCore autorstwa Liama Cottle'a. Nie wszystkie interfejsy konfiguracyjne akceptują ten sam zestaw znaków, dlatego stosowanie prostych nazw pozwala uniknąć problemów z ich ustawianiem, edycją i wyświetlaniem.
+
+### Oznaczanie repeaterów zasilanych solarnie
+
+Ponad rok temu stosowaliśmy praktykę oznaczania repeaterów zasilanych solarnie i działających całkowicie niezależnie od sieci energetycznej za pomocą gwiazdki (`*`) lub emoji słońca (☀️). Obecnie nie jest to zalecana praktyka. Emoji mogą być nieprawidłowo wyświetlane na ekranach urządzeń standalone, a dodatkowo zajmują więcej miejsca w advercie. Gwiazdka, choć może zostać zaakceptowana w ustawieniach repeatera, nie jest obsługiwana przez komendę CLI `set name`. Zamiast tego stosuj jednolity dopisek `SOL` na końcu nazwy. Oznacza on stałą instalację wyposażoną w panel słoneczny i akumulator, działającą całkowicie niezależnie od sieci energetycznej.
+
+Zobacz też: [oznaczenia repeaterów](/dokumentacja/meshcore/aktualne-presety#oznaczenia-repeaterow).
 
 ## Czy repeater solarny przetrwa zimę?
 
