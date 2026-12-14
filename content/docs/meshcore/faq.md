@@ -166,9 +166,9 @@ Tak. Włączony companion odbiera wiadomości bez telefonu i przechowuje je w pa
 
 Po wyłączeniu lub restarcie companiona przepadają wiadomości, których aplikacja jeszcze nie pobrała. Gdy pamięć się zapełni, nowe wiadomości zastępują najstarsze z kanałów. Jeśli pamięć jest pełna i są w niej tylko wiadomości prywatne, companion nie zapisze żadnej nowej.
 
-## Czy MeshCore obsługuje przesyłanie zdjęć, plików i głosu?
+## Czy obsługiwane jest przesyłanie zdjęć, plików i głosówek?
 
-Standardowa aplikacja MeshCore (autorstwa Liama Cottle'a) służy przede wszystkim do przesyłania krótkich wiadomości tekstowych. Technologia LoRa zapewnia duży zasięg przy niewielkim poborze energii, jednak kosztem bardzo niskiej przepustowości.
+Główna aplikacja MeshCore (autorstwa Liama Cottle'a) służy przede wszystkim do przesyłania krótkich wiadomości tekstowych. Technologia LoRa zapewnia duży zasięg przy niewielkim poborze energii, jednak kosztem bardzo niskiej przepustowości.
 
 Istnieją alternatywne aplikacje i eksperymentalne rozwiązania umożliwiające przesyłanie silnie skompresowanych obrazów o bardzo niskiej jakości czy krótkich nagrań głosowych. Transmisja takich danych wymaga jednak wysłania wielu pakietów, co znacząco wydłuża łączny czas nadawania w porównaniu ze zwykłą wiadomością tekstową. Prowadzi to do zwiększonego zajęcia kanału radiowego, większego ryzyka kolizji pakietów oraz dodatkowego obciążenia repeaterów, negatywnie wpływając na funkcjonowanie całej sieci.
 
