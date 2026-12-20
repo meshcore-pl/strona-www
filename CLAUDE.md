@@ -4,10 +4,10 @@ Strona [meshcorepolska.org](https://meshcorepolska.org), czyli polska społeczno
 
 ## Uruchamianie
 
-- `node index.js` (nie uruchamiaj samodzielnie, jeśli użytkownik tego nie prosi). Lint: `npx eslint .` (eslint nie jest w devDependencies). Brak kroku budowania: frontend to czysty CSS i JS z `public/`.
+- `node index.js`. Lint: `npx eslint .` (eslint nie jest w devDependencies). Brak kroku budowania: frontend to czysty CSS i JS z `public/`.
 - Brak testów (`package.json` nie ma skryptu `test`). Nie dodawaj testów bez wyraźnego polecenia.
 - Produkcja: PM2, proces `mcwww` (`ecosystem.config.js`); `npm run update` = pull + `npm ci --omit=dev` + `pm2 restart mcwww`. Serwer po starcie wysyła `process.send('ready')` (PM2 `wait_ready`).
-- `.env` (wzór w `.env.example`, ładowany przez `process.loadEnvFile()`, nie dotenv): `NODE_ENV`, `DOMAIN`, `PORT`, `CDN_SEFINEK_URL`, `MONGODB_URL`, `REDIS_HOST`, `REDIS_PASSWD`, `DISCORD_INVITE_CODE`, `TCPDATA_HOST`, `TCPDATA_PORT`, `MAILER_HOST`, `MAILER_PORT`, `MAILER_AUTH_USER`, `MAILER_AUTH_PASSWD`, `TURNSTILE_SITEKEY`, `TURNSTILE_SECRET`, opcjonalnie `TESTERS_TURNSTILE_SITEKEY`.
+- `.env` (wzór i lista zmiennych w `.env.example`, ładowany przez `process.loadEnvFile()`, nie dotenv).
   - `DOMAIN`: pełny adres z protokołem, bez ukośnika na końcu; ustawiany raz przy starcie w `app.locals.domain` (canonicale, OG).
   - `CDN_SEFINEK_URL`: adres bazowy CDN bez ukośnika (produkcja `https://cdn.sefinek.net`, lokalnie np. `http://127.0.0.1:5180`); trafia do `app.locals.cdn`, do `data-cdn` na `<body>` (dynamiczne `import()` w `docs.js` i `region-generator.js`) i do `scriptSrc`/`styleSrc` w CSP.
   - `MONGODB_URL`/`REDIS_*`: ta sama baza MongoDB i Redis (baza 8), z których korzystają `map.meshcoreprofiles.com` i `cronjobs`.
@@ -69,7 +69,5 @@ Changelogi aplikacji i firmware, tłumaczenia wpisów z `blog.meshcore.io` i tre
 
 ## Styl kodu
 
-- Tabulatory, pojedyncze cudzysłowy, średniki, `prefer-const`, przecinki końcowe w wieloliniowych tablicach i obiektach (`eslint.config.mjs`).
 - Nie dodawaj komentarzy w kodzie, właściciel utrzymuje kod bez komentarzy.
-- Nie używaj znaku pauzy (U+2014) w plikach zapisywanych do repo.
-- Backend (`routes/`, `controllers/`, `services/`, `middlewares/`, `utils/`) to ESM (`import`/`export`, `import.meta.dirname`; `.env` ładuje `loadEnv.js`, importowany jako pierwszy). `public/js` to moduły ES przeglądarki (eslint `sourceType: 'module'`).
+- Backend (`routes/`, `controllers/`, `services/`, `middlewares/`, `utils/`) to ESM (`import.meta.dirname`; `.env` ładuje `loadEnv.js`, importowany jako pierwszy). `public/js` to moduły ES przeglądarki (eslint `sourceType: 'module'`).
