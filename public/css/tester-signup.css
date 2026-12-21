@@ -1,4 +1,5 @@
-#tester-banner:not([hidden]) {
+#tester-banner:not([hidden]),
+#play-banner:not([hidden]) {
 	position: fixed;
 	right: 12px;
 	bottom: calc(12px + env(safe-area-inset-bottom));
@@ -16,7 +17,8 @@
 	box-shadow: var(--shadow-card), 0 24px 60px -20px rgba(0, 0, 0, .8);
 }
 
-#tester-banner__text {
+#tester-banner__text,
+#play-banner__text {
 	display: flex;
 	flex-direction: column;
 	gap: 2px;
@@ -25,7 +27,8 @@
 	line-height: 1.45;
 }
 
-#tester-banner__text strong {
+#tester-banner__text strong,
+#play-banner__text strong {
 	color: var(--text);
 	font-size: 20px;
 	line-height: 1.25;
@@ -35,6 +38,17 @@
 	display: flex;
 	justify-content: flex-end;
 	gap: 8px;
+}
+
+#play-banner__actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+#play-banner img {
+	display: block;
 }
 
 #tester-dialog {

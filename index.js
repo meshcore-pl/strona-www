@@ -28,9 +28,8 @@ const { DOMAIN, NODE_ENV, PORT, CDN_SEFINEK_URL } = process.env;
 const isProd = NODE_ENV === 'production';
 if (!CDN_SEFINEK_URL) throw new Error('Missing required environment variable: CDN_SEFINEK_URL');
 
-// Zapisy do testów MeshCore Flashera trafiają do API polskiej mapy; bez klucza witryny widżetu MeshCore Testers baner się nie pokazuje.
-const TESTER_SIGNUP_URL = 'https://mapa.meshcorepolska.org/api/v1/tester-signup';
-const { TESTERS_TURNSTILE_SITEKEY } = process.env;
+// Włączyć, gdy aplikacja MeshCore Flasher będzie publicznie dostępna w Google Play.
+const FLASHER_PLAY_BANNER = false;
 
 // Create an Express app
 const app = express();
@@ -40,7 +39,7 @@ if (isProd) app.set('trust proxy', 1);
 app.set('view engine', 'ejs');
 app.locals.domain = `${DOMAIN}${isProd ? '' : `:${PORT}`}`;
 app.locals.cdn = CDN_SEFINEK_URL;
-app.locals.testerSignup = TESTERS_TURNSTILE_SITEKEY ? { url: TESTER_SIGNUP_URL, sitekey: TESTERS_TURNSTILE_SITEKEY } : null;
+app.locals.playBanner = FLASHER_PLAY_BANNER;
 const [releaseVersion, buildMetadata] = version.split('+');
 const buildDate = (/^(\d{4})(\d{2})(\d{2})$/).exec(buildMetadata || '');
 app.locals.v = releaseVersion;
@@ -69,7 +68,7 @@ app.use(helmet({
 			styleSrc: ['\'self\'', CDN_SEFINEK_URL, 'https://fonts.googleapis.com'],
 			fontSrc: ['\'self\'', 'https://fonts.gstatic.com'],
 			imgSrc: ['\'self\'', 'https://flasher.meshcore.io', 'https://blog.meshcore.io'],
-			connectSrc: ['\'self\'', 'https://challenges.cloudflare.com', 'https://cdn.jsdelivr.net', new URL(TESTER_SIGNUP_URL).origin],
+			connectSrc: ['\'self\'', 'https://challenges.cloudflare.com', 'https://cdn.jsdelivr.net'],
 			frameSrc: ['https://challenges.cloudflare.com'],
 			workerSrc: ['\'self\''],
 			manifestSrc: ['\'self\''],
