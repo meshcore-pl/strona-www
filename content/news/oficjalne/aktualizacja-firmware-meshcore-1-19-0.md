@@ -1,7 +1,7 @@
 ---
 title: Zmiany w firmware MeshCore 1.19.0 - telemetria GPS i dostęp tylko do odczytu
 description: MeshCore 1.19.0 pozwala śledzić ruch węzłów na podstawie danych GPS. W repeaterach i czujnikach można teraz ustawić osobne hasło do logowania w trybie tylko do odczytu.
-createdAt: 03.12.2026
+createdAt: 3.12.2026
 updatedAt: 06.12.2026
 themeColor: '#21263d'
 sourceUrl: https://blog.meshcore.io/2026/12/03/release-1-19-0

@@ -1,7 +1,7 @@
 ---
 title: Błędy w aplikacji MeshCore 1.51.0
 description: MeshCore 1.51.0 resetuje 3-bajtowe trasy do flood przy wysyłaniu wiadomości prywatnych. Zerowa liczba prób flood blokuje wysyłkę do kontaktów bez znanej trasy.
-createdAt: 09.11.2026
+createdAt: 9.11.2026
 updatedAt: 23.11.2026
 tags: [Aplikacja]
 ---

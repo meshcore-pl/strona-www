@@ -1,7 +1,7 @@
 ---
 title: MeshCore 1.51.1 - poprawki wysyłania wiadomości prywatnych
 description: MeshCore 1.51.1 poprawia obsługę tras i ustawień wysyłania wiadomości prywatnych. Wersja na macOS otrzymała podpis cyfrowy i weryfikację Apple.
-createdAt: 09.11.2026
+createdAt: 9.11.2026
 tags: [Lista zmian, Aplikacja]
 ---
 

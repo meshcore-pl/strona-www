@@ -1,7 +1,7 @@
 ---
 title: Zmiany w Ripple UI 12.3 - mapy ePaper, Wi-Fi i kompas
 description: Ripple UI 12.3 wprowadza dithering map na ekranach ePaper, pobieranie kafelków przez Wi-Fi, poprawki stabilności i obsługę nowych urządzeń Seeed.
-createdAt: 03.11.2026
+createdAt: 3.11.2026
 themeColor: '#99a0a7'
 sourceUrl: https://blog.meshcore.io/2026/11/03/ripple-12.3
 sourceAuthor: scott-powell
