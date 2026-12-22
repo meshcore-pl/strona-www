@@ -9,18 +9,18 @@ import ApiRouter from './routes/Api.js';
 import WebRouter from './routes/Web.js';
 
 // Middleware imports
-import timeout from './middlewares/timeout.js';
-import cors from './middlewares/cors.js';
-import blockAiBots from './middlewares/blockAiBots.js';
-import chatgptNotice from './middlewares/chatgptNotice.js';
-import logger from './global/middlewares/morgan.js';
-import * as limiter from './middlewares/ratelimit.js';
+import timeout from './middleware/timeout.js';
+import cors from './middleware/cors.js';
+import blockAiBots from './middleware/blockAiBots.js';
+import chatgptNotice from './middleware/chatgptNotice.js';
+import logger from './global/middleware/morgan.js';
+import * as limiter from './middleware/ratelimit.js';
 
 // Utils
 import RenderError from './utils/renderError.js';
 import buildSeo from './utils/seo.js';
 import { DEFAULT_THEME_COLOR } from './utils/seoImage.js';
-import noindex from './global/middlewares/noindex.js';
+import noindex from './global/middleware/noindex.js';
 import pluralizePolish from './utils/pluralizePolish.js';
 
 const { version } = pkg;

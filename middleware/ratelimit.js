@@ -1,4 +1,4 @@
-import createRateLimit from '../global/middlewares/rateLimit.js';
+import createRateLimit from '../global/middleware/rateLimit.js';
 import RenderError from '../utils/renderError.js';
 
 const handler = (req, res) => RenderError(res, 429);

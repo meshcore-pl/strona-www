@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import * as limiter from '../middlewares/ratelimit.js';
+import * as limiter from '../middleware/ratelimit.js';
 import * as stats from '../controllers/api/Stats.js';
 import * as news from '../controllers/api/News.js';
 import * as regions from '../controllers/api/Regions.js';
