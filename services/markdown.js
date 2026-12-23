@@ -28,16 +28,19 @@ const getJpegSize = buf => {
 	return null;
 };
 
+const getGifSize = buf => ({ width: buf.readUInt16LE(6), height: buf.readUInt16LE(8) });
+
+const IMAGE_SIZE_READERS = { '.png': getPngSize, '.jpg': getJpegSize, '.jpeg': getJpegSize, '.gif': getGifSize };
+
 const getLocalImageSize = href => {
 	if (!href || href[0] !== '/' || href[1] === '/') return null;
 
 	const clean = href.split(/[?#]/)[0];
-	const ext = path.extname(clean).toLowerCase();
-	if (ext !== '.png' && ext !== '.jpg' && ext !== '.jpeg') return null;
+	const readSize = IMAGE_SIZE_READERS[path.extname(clean).toLowerCase()];
+	if (!readSize) return null;
 
 	try {
-		const buf = fs.readFileSync(path.join(PUBLIC_DIR, decodeURIComponent(clean)));
-		return ext === '.png' ? getPngSize(buf) : getJpegSize(buf);
+		return readSize(fs.readFileSync(path.join(PUBLIC_DIR, decodeURIComponent(clean))));
 	} catch {
 		return null;
 	}

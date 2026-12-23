@@ -3,10 +3,15 @@ title: Podsumowanie roku 2026 w MeshCore i świąteczne życzenia
 description: Oś czasu najważniejszych wydarzeń 2026 roku w MeshCore - firmware, aplikacja, spór o znak towarowy i rozwój polskiej społeczności. Do tego świąteczne życzenia!
 createdAt: 23.12.2026
 tags: [Społeczność]
+image: /images/brand/podsumowanie-2026-og.png
+imageAlt: Wesołych Świąt! Podsumowanie roku 2026 w MeshCore
+themeColor: '#0b1c30'
 featured: true
 ---
 
 # Rok 2026 w MeshCore - oś czasu i życzenia od MeshCore Polska
+![Zimowa noc w górach. Wiadomość wędruje między domami przez repeatery i maszt przystrojony jak choinka. Napis: Wesołych Świąt!](/images/brand/podsumowanie-2026.gif)
+
 Święta tuż-tuż, repeatery (oby) naładowane, więc to dobry moment, żeby na chwilę odłożyć lutownicę i spojrzeć wstecz.
 
 Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spolecznosc/podsumowanie-roku-meshcore) napisał, że nie ma pojęcia, jak będzie wyglądał 2026 rok. Dziś już wiemy: było intensywnie.
