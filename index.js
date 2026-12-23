@@ -67,7 +67,7 @@ app.use(helmet({
 			scriptSrc: ['\'self\'', CDN_SEFINEK_URL, 'https://cdn.jsdelivr.net', 'https://challenges.cloudflare.com'],
 			styleSrc: ['\'self\'', CDN_SEFINEK_URL, 'https://fonts.googleapis.com'],
 			fontSrc: ['\'self\'', 'https://fonts.gstatic.com'],
-			imgSrc: ['\'self\'', 'https://flasher.meshcore.io', 'https://blog.meshcore.io'],
+			imgSrc: ['\'self\'', 'https://flasher.meshcore.io', 'https://blog.meshcore.io', 'https://sefinek.net/favicon.ico', 'https://meshcoreprofiles.com/favicon.ico'],
 			connectSrc: ['\'self\'', 'https://challenges.cloudflare.com', 'https://cdn.jsdelivr.net'],
 			frameSrc: ['https://challenges.cloudflare.com'],
 			workerSrc: ['\'self\''],

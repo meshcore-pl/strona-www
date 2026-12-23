@@ -12,7 +12,7 @@ featured: true
 Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spolecznosc/podsumowanie-roku-meshcore) napisał, że nie ma pojęcia, jak będzie wyglądał 2026 rok. Dziś już wiemy: było intensywnie.
 
 ## Rok w skrócie
-- **Polska mapa mocno się zagęściła.** Gdy 22 sierpnia zaczęliśmy zbierać [statystyki](/statystyki), były na niej 3544 węzły. Cztery miesiące później jest ich już 4253, w tym 3239 repeaterów.
+- **Polska mapa mocno się zagęściła.** Gdy 22 sierpnia zaczęliśmy zbierać [statystyki](/statystyki), były na niej 3544 węzły. Dziś jest ich już 4253, w tym 3239 repeaterów. W zaledwie cztery miesiące liczba węzłów wzrosła **o 709, czyli o 20%**.
 - **Regiony na dobre weszły do użytku.** Najpierw filtrowanie wiadomości kanałowych, potem domyślny zakres, a na koniec limity ruchu flood.
 - **Aktualizacja repeatera na dachu coraz rzadziej wymaga drabiny.** To zasługa bootloadera OTAFIX, aktualizacji z drona i GDFU.
 - **Zespół MeshCore przeszedł trudny okres.** Rozłam i spór o znak towarowy pokazały jednak, że w społeczności siła.
@@ -44,7 +44,7 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 
   **[Wielobajtowe skróty trasy](/aktualnosci/oprogramowanie/usprawnienia-diagnostyki-trasy)**
 
-  Dzięki firmware 1.14.0 łatwiej ustalić, przez które repeatery przeszła wiadomość. Dochodzi też wykrywanie pętli.
+  Po aktualizacji firmware do wersji 1.14.0 łatwiej ustalić, przez które repeatery przeszła wiadomość. Dochodzi też wykrywanie pętli.
 
 - 20 marca
 
@@ -158,7 +158,7 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 
   Nasza mapa obejmuje już cały świat.
 
-- 4 sierpnia
+- 2 sierpnia
 
   **[Aktualności](/aktualnosci)**
 
@@ -182,7 +182,7 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 
   Pracujemy nad serwisem z profilami użytkowników. Dzięki nim łatwiej będzie znaleźć właściciela węzła i się z nim skontaktować.
 
-- 26 sierpnia
+- 28 sierpnia
 
   **[Statystyki polskiej sieci](/statystyki)**
 
@@ -216,7 +216,7 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 
 ### Październik
 
-- 6 października
+- 2 października
 
   **[Generator regionów](/generator-regionow)**
 
@@ -301,12 +301,12 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 </div>
 
 ## Dziękujemy!
-Sieć mesh nie istnieje bez ludzi - to jest jasne. Dziękujemy wszystkim, którzy w tym roku:
+Sieć mesh nie istnieje bez ludzi. Dziękujemy wszystkim, którzy w tym roku:
 
 - Postawili repeater na dachu, balkonie, maszcie czy gdziekolwiek indziej i przekonali sąsiada, że to nie podsłuch (bez pomocy dzielnicowego).
 - Na [Discordzie](/discord) odpowiadali na pytania początkujących, nawet gdy padały po raz setny.
 - Zgłaszali błędy, poprawki do tłumaczeń i propozycje regionów.
-- Testowali nasze aplikacje na telefony z Androidem (wymóg Google).
+- Testowali nasze aplikacje na Androida i pomogli nam spełnić wymagania Google Play.
 - Ulepszali nasz serwer Discord za pomocą boostów, nosili tag MCPL i zapraszali do nas swoich znajomych.
 
 Dziękujemy też twórcom MeshCore i wszystkim osobom, które [rozwijają firmware](https://github.com/meshcore-dev/MeshCore), aplikację i narzędzia. Bez Was nie byłoby czego podsumowywać.
@@ -329,6 +329,6 @@ _Zespół MeshCore Polska_
 
 <p class="news-supporters">
   Wspierane przez
-  <a href="https://sefinek.net"><img src="/images/logo/sefinek.ico" width="18" height="18" alt="">sefinek.net</a>
-  <a href="https://meshcoreprofiles.com"><img src="/images/logo/meshcoreprofiles.ico" width="18" height="18" alt="">meshcoreprofiles.com</a>
+  <a href="https://sefinek.net"><img src="https://sefinek.net/favicon.ico" width="18" height="18" alt="">sefinek.net</a>
+  <a href="https://meshcoreprofiles.com"><img src="https://meshcoreprofiles.com/favicon.ico" width="18" height="18" alt="">meshcoreprofiles.com</a>
 </p>
