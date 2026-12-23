@@ -14,7 +14,7 @@ Zmiany dotyczące `mapa.meshcorepolska.org` znajdziesz osobno: kliknij ikonę `i
 > [!TIP]
 > Jeśli po aktualizacji strona nie wyświetla się poprawnie, wykonaj twarde odświeżenie kombinacją `CTRL + F5`.
 
-## v1.11.1 (23.12.2026)
+## v1.12.0 (23.12.2026)
 1. Aktualności
    - Dodano wpis [Podsumowanie roku 2026](https://meshcorepolska.org/aktualnosci/spolecznosc/podsumowanie-roku-2026) z osią czasu najważniejszych wydarzeń.
    - Od wersji 1.11.0 pojawiły się też wpisy: [Firmware 1.19.0](https://meshcorepolska.org/aktualnosci/lista-zmian/aktualizacja-firmware-meshcore-1-19-0), [GDFU](https://meshcorepolska.org/aktualnosci/poradnik/gdfu-aktualizacje-ota), [meshcore-cli 1.6](https://meshcorepolska.org/aktualnosci/narzedzia/meshcore-cli-poza-powloka), [Jak MeshCore znajduje nowe trasy?](https://meshcorepolska.org/aktualnosci/poradnik/jak-meshcore-znajduje-nowe-trasy) i [Ripple UI 13.0](https://meshcorepolska.org/aktualnosci/oprogramowanie/aktualizacja-ripple-13-0).
@@ -23,8 +23,9 @@ Zmiany dotyczące `mapa.meshcorepolska.org` znajdziesz osobno: kliknij ikonę `i
 3. Zmniejszono zdjęcia w tle strony głównej (z osobną wersją dla mniejszych ekranów), logo w stopce i ilość danych pobieranych do trybu offline.
 4. Zoptymalizowano rysowanie wizualizacji sieci na stronie głównej.
 5. Dodano komunikat dla osób, które trafiły na stronę z ChataGPT.
-6. Zaktualizowano zależności backendu.
-7. Inne drobne poprawki.
+6. Dodano domyślnie włączony motyw zimowy. Aby wrócić do klasycznego wyglądu strony, kliknij płatek śniegu w górnym menu.
+7. Zaktualizowano zależności backendu.
+8. Inne drobne poprawki.
 
 ## v1.11.0 (27.11.2026)
 1. [Generator regionów](https://meshcorepolska.org/generator-regionow) (więcej we wpisie [Odświeżony generator regionów MeshCore](https://meshcorepolska.org/aktualnosci/spolecznosc/nowy-generator-regionow))

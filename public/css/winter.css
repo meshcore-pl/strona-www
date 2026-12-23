@@ -1,0 +1,171 @@
+#snow {
+	display: none;
+}
+
+@media screen {
+	:root[data-theme="winter"] {
+		--bg: #060e1b;
+		--bg-alt: #0a1626;
+		--card: #0f2034;
+		--glass-bg: #0e2035b3;
+		--glass-bg-strong: #0b192bf2;
+		--border: #a4d8ff26;
+		--border-strong: #a4d8ff4d;
+		--text: #f1f8ff;
+		--text-muted: #afc2d8;
+		--blue: #79ccff;
+		--blue-hover: #acebff;
+	}
+
+	[data-theme="winter"] body {
+		--glow-size: 85% 85%;
+		--glow-pos: 15% 0%;
+		--glow-color: #235a9359;
+		--glow-size-2: 75% 90%;
+		--glow-pos-2: 95% 15%;
+		--glow-color-2: #44469747;
+	}
+
+	[data-theme="winter"] #snow {
+		position: fixed;
+		inset: 0;
+		z-index: -1;
+		display: block;
+		overflow: hidden;
+		background:
+			var(--landscape, none),
+			radial-gradient(ellipse 52% 55% at 63% -10%, #45ffd932, transparent),
+			radial-gradient(ellipse 38% 65% at 91% -20%, #49bbff33, transparent);
+		pointer-events: none;
+	}
+
+	[data-theme="winter"] #snow::before, [data-theme="winter"] #snow::after {
+		position: absolute;
+		inset: calc(-1 * var(--tile)) -24px 0;
+		background: url('/images/meshcore/snow.svg') repeat 0 0 / var(--tile) var(--tile);
+		content: '';
+	}
+
+	#snow::before {
+		--tile: 360px;
+		opacity: .3;
+	}
+
+	[data-theme="winter"] #snow::after {
+		--tile: 540px;
+		background-position: 170px 80px;
+		opacity: .55;
+	}
+
+	[data-theme="winter"] body[data-page="home"] {
+		--landscape-height: min(clamp(108px, 11vw, 200px), 16svh);
+		--mast-position: 50%;
+		--landscape: url('/images/meshcore/winter.svg') var(--mast-position) bottom / max(100%, 980px) var(--landscape-height) no-repeat;
+	}
+
+	[data-theme="winter"] #hero {
+		display: grid;
+		align-items: center;
+		min-height: 100svh;
+		padding-top: calc(var(--nav-h) + 32px);
+		padding-bottom: var(--landscape-height);
+	}
+
+	[data-theme="winter"] #hero__inner {
+		width: 100%;
+	}
+
+	[data-theme="winter"] #hero h1 span {
+		color: #99e2ff;
+		text-shadow: 0 0 32px #4ccaff40;
+	}
+
+	@supports (background-clip: text) {
+		[data-theme="winter"] #hero h1 span {
+			background: linear-gradient(110deg, #d6f6ff, #78d5ff 54%, #92f6e1);
+			background-clip: text;
+			color: transparent;
+		}
+	}
+
+	[data-theme="winter"] #hero .eyebrow::before {
+		color: #8be6ef;
+	}
+
+	[data-theme="winter"] #hero .btn--secondary {
+		background: var(--bg-alt);
+	}
+
+	[data-theme="winter"] #hero .btn--secondary:hover {
+		background: var(--card);
+	}
+
+	[data-theme="winter"] #hero .stat {
+		background: var(--glass-bg-strong);
+	}
+
+	@media (max-width: 880px) {
+		[data-theme="winter"] #hero__lead {
+			color: #c8daed;
+			text-shadow: 0 1px 3px var(--bg), 0 0 8px var(--bg);
+		}
+
+		[data-theme="winter"] #mesh-map-glass {
+			background: #060e1bb3;
+		}
+	}
+
+	@media (max-width: 490px) {
+		[data-theme="winter"] body[data-page="home"] {
+			--mast-position: calc(50% + 50vw - 16px);
+		}
+	}
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+	[data-theme="winter"] #snow::before {
+		animation: snowfall 28s linear infinite;
+	}
+
+	[data-theme="winter"] #snow::after {
+		animation: snowfall 19s linear -6s infinite;
+	}
+
+	[data-theme="winter"] body[data-page="home"]::after {
+		position: fixed;
+		z-index: -1;
+		left: var(--mast-position);
+		bottom: calc(var(--landscape-height) * 155 / 176);
+		width: calc(var(--landscape-height) * .42);
+		aspect-ratio: 1;
+		translate: -50% 50%;
+		background: radial-gradient(circle, #fff 5%, #ff969f 9%, #ff304fc9 16%, #ff173c40 40%, transparent 70%);
+		animation: beacon 3.2s ease-in-out infinite;
+		pointer-events: none;
+		content: '';
+	}
+}
+
+@keyframes beacon {
+	0%, 38%, 100% {
+		opacity: 0;
+	}
+
+	8% {
+		opacity: 1;
+	}
+}
+
+@keyframes snowfall {
+	25% {
+		transform: translate(18px, calc(var(--tile) * .25));
+	}
+
+	75% {
+		transform: translate(-18px, calc(var(--tile) * .75));
+	}
+
+	100% {
+		transform: translateY(var(--tile));
+	}
+}

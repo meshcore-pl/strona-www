@@ -678,7 +678,7 @@ select.form-control option {
 	color: var(--red-bright);
 }
 
-#nav__toggle {
+#nav__toggle, #nav__winter {
 	display: none;
 	justify-content: center;
 	align-items: center;
@@ -692,7 +692,7 @@ select.form-control option {
 	cursor: pointer;
 }
 
-#nav__toggle svg {
+#nav__toggle svg, #nav__winter svg {
 	width: 20px;
 	height: 20px;
 	fill: none;
@@ -701,11 +701,31 @@ select.form-control option {
 	stroke-linecap: round;
 }
 
+#nav__winter:not([hidden]) {
+	display: inline-flex;
+}
+
+#nav__winter svg {
+	stroke-width: 1.7;
+	stroke-linejoin: round;
+}
+
+#nav__winter[aria-pressed="true"] {
+	border-color: #90e7ff66;
+	background: #72d9ff1a;
+	box-shadow: inset 0 0 12px #72d9ff15;
+	color: #a4ebff;
+}
+
+#nav__winter:hover {
+	border-color: currentColor;
+}
+
 #nav__links-cta {
 	display: none;
 }
 
-@media (max-width: 1250px) {
+@media (max-width: 1310px) {
 	#nav__toggle {
 		display: inline-flex;
 	}
@@ -774,7 +794,7 @@ select.form-control option {
 	}
 }
 
-@media (max-width: 480px) {
+@media (max-width: 520px) {
 	#nav__cta {
 		display: none;
 	}
@@ -782,6 +802,13 @@ select.form-control option {
 	#nav__links-cta {
 		display: inline-flex;
 		margin-top: 6px;
+	}
+}
+
+@media (max-width: 355px) {
+	#nav__brand span {
+		white-space: normal;
+		line-height: 1.1;
 	}
 }
 
