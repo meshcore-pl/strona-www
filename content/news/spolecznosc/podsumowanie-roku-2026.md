@@ -326,6 +326,7 @@ A na 2027 rok życzymy Wam:
 ## Plany na 2027
 - Dokończyć i wydać aplikację MeshCore Flasher na urządzenia mobilne.
 - Rozpocząć testy MeshCore Profiles, a następnie udostępnić serwis dla wszystkich.
+- Stworzyć MeshCore Launcher na komputery - program, który ułatwi codzienne korzystanie z MeshCore i zadba o szybkie, bezproblemowe aktualizacje. Jeśli włączycie autostart, po zalogowaniu do systemu przywita Was już otwarta aplikacja MeshCore.
 
 Wesołych Świąt i szczęśliwego Nowego Roku! Do usłyszenia w eterze!
 
