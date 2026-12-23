@@ -15,7 +15,7 @@ Rok temu Scott Powell w [podsumowaniu pierwszego roku MeshCore](/aktualnosci/spo
 - **Polska mapa mocno się zagęściła.** Gdy 22 sierpnia zaczęliśmy zbierać [statystyki](/statystyki), były na niej 3544 węzły. Dziś jest ich już 4253, w tym 3239 repeaterów. W zaledwie cztery miesiące liczba węzłów wzrosła **o 709, czyli o 20%**.
 - **Regiony na dobre weszły do użytku.** Najpierw filtrowanie wiadomości kanałowych, potem domyślny zakres, a na koniec limity ruchu flood.
 - **Aktualizacja repeatera na dachu coraz rzadziej wymaga drabiny.** To zasługa bootloadera OTAFIX, aktualizacji z drona i GDFU.
-- **Zespół MeshCore przeszedł trudny okres.** Rozłam i spór o znak towarowy pokazały jednak, że w społeczności siła.
+- **Twórcy MeshCore mają za sobą trudny rok.** W kwietniu globalny zespół odpowiedzialny za cały projekt ogłosił [rozłam](/aktualnosci/spolecznosc/rozlam-w-zespole-meshcore). Poszło między innymi o znak towarowy, o który Andy Kirby wystąpił bez wiedzy pozostałych.
 - **Powstała społeczność MeshCore Polska.** Serwer Discord założyliśmy 21 czerwca, a na początku grudnia było nas już 600. I to bez żadnej wielkiej kampanii reklamowej! Wieść o nas rozeszła się sama.
 - **Mamy własne narzędzia.** To między innymi mapa węzłów, flasher, generator regionów, statystyki i aplikacja MeshCore Map na Androida. Powstała też dokumentacja techniczna po polsku.
 
