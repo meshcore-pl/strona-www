@@ -18,7 +18,7 @@ const MESHCORE_REGIONS = {
 		name: 'Polska',
 		scope: 'pl',
 		channels: ['#polska'],
-		socials: { discord: 'https://discord.gg/g4W4Gx6Aw' },
+		socials: { discord: 'https://meshcorepolska.org/discord' },
 	},
 	voivodeships: {
 		ds: {
