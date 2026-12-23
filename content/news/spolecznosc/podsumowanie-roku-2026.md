@@ -323,6 +323,10 @@ A na 2027 rok życzymy Wam:
 - Repeaterów, które same wstają po zimie.
 - Nowych węzłów tam, gdzie dziś na mapie jest pusto.
 
+## Plany na 2027
+- Dokończyć i wydać aplikację MeshCore Flasher na urządzenia mobilne.
+- Rozpocząć testy MeshCore Profiles, a następnie udostępnić serwis dla wszystkich.
+
 Wesołych Świąt i szczęśliwego Nowego Roku! Do usłyszenia w eterze!
 
 _Zespół MeshCore Polska_
