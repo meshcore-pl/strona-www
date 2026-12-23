@@ -265,6 +265,7 @@
 	const rings = [];
 	let width = 0, height = 0, scale = 1, offsetX = 0, offsetY = 0, dpr = 1;
 	let staticLayer = null;
+	let px = [];
 	const cityHitAreas = [];
 
 	const toPx = n => [offsetX + n.x * scale, offsetY + n.y * scale];
@@ -344,6 +345,16 @@
 				});
 			});
 			s.shadowBlur = 0;
+		}
+
+		px = nodes.map(toPx);
+		s.strokeStyle = 'rgba(154, 171, 209, 0.12)';
+		s.lineWidth = 1;
+		for (const [a, b] of edges) {
+			s.beginPath();
+			s.moveTo(...px[a]);
+			s.lineTo(...px[b]);
+			s.stroke();
 		}
 	};
 
@@ -446,28 +457,20 @@
 		ctx.clearRect(0, 0, width, height);
 		if (staticLayer) ctx.drawImage(staticLayer, 0, 0, width, height);
 
-		const px = nodes.map(toPx);
-
 		edges.forEach(([a, b], i) => {
+			const heat = edgeHeat[i];
+			if (heat <= 0.02) return;
 			const [ax, ay] = px[a];
 			const [bx, by] = px[b];
-			const heat = edgeHeat[i];
 			ctx.beginPath();
 			ctx.moveTo(ax, ay);
 			ctx.lineTo(bx, by);
+			ctx.lineWidth = 3.5;
+			ctx.strokeStyle = `rgba(${RED}, ${0.12 * heat})`;
+			ctx.stroke();
 			ctx.lineWidth = 1;
-			if (heat > 0.02) {
-				const hot = heat;
-				ctx.lineWidth = 3.5;
-				ctx.strokeStyle = `rgba(${RED}, ${0.12 * heat})`;
-				ctx.stroke();
-				ctx.lineWidth = 1;
-				ctx.strokeStyle = `rgba(${hot > 0.5 ? BRIGHT : RED}, ${0.14 + heat * 0.6})`;
-				ctx.stroke();
-			} else {
-				ctx.strokeStyle = 'rgba(154, 171, 209, 0.12)';
-				ctx.stroke();
-			}
+			ctx.strokeStyle = `rgba(${heat > 0.5 ? BRIGHT : RED}, ${heat * 0.74})`;
+			ctx.stroke();
 		});
 
 		rings.forEach(ring => {

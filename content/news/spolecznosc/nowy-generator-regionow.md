@@ -7,7 +7,6 @@ themeColor: '#0e0d17'
 image: /images/screens/nowy-generator-regionow.jpg
 imageAlt: Generator regionów MeshCore z wyborem sprzętu i ustawieniami repeatera
 tags: [Społeczność, Narzędzia]
-featured: true
 ---
 
 # Nowości w serwisie MeshCore Polska

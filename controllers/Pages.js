@@ -28,4 +28,4 @@ export const offline = (req, res) => {
 	res.render('offline.ejs');
 };
 
-export const discord = (req, res) => res.redirect(301, `https://discord.com/invite/${process.env.DISCORD_INVITE_CODE}`);
+export const discord = (req, res) => res.redirect(302, `https://discord.com/invite/${process.env.DISCORD_INVITE_CODE}`);

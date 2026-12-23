@@ -31,7 +31,13 @@
 }
 
 #outro {
-	background: url('/images/photos/miasto-z-drona.jpg') center / cover no-repeat fixed, var(--bg-alt);
+	background: url('/images/photos/miasto-z-drona.webp') center / cover no-repeat fixed, var(--bg-alt);
+}
+
+@media (max-width: 800px) {
+	#outro {
+		background-image: url('/images/photos/miasto-z-drona-1600.webp');
+	}
 }
 
 @supports (-webkit-touch-callout: none) {
@@ -101,7 +107,13 @@
 
 .section--photo {
 	position: relative;
-	background: url('/images/photos/zachod-nad-miasteczkiem.jpg') center / cover no-repeat fixed, var(--bg);
+	background: url('/images/photos/zachod-nad-miasteczkiem.webp') center / cover no-repeat fixed, var(--bg);
+}
+
+@media (max-width: 800px) {
+	.section--photo {
+		background-image: url('/images/photos/zachod-nad-miasteczkiem-1600.webp');
+	}
 }
 
 @supports (-webkit-touch-callout: none) {

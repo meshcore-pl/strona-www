@@ -43,7 +43,10 @@
 				<a href="/aktualnosci" class="btn btn--secondary"><svg class="docs-pagination__icon" aria-hidden="true"><use href="/icons.svg#arrow-left"></use></svg> Wróć do aktualności</a>
 
 				<div id="news-post__meta">
-					<span class="news-post-card__date"><%= post.updatedAt ? `Zaktualizowano: ${post.updatedAt}` : `Opublikowano: ${post.createdAt}` %></span>
+					<div id="news-post__dates">
+						<span class="news-post-card__date"><%= post.sourceUrl ? 'Opublikowano oryginał' : 'Opublikowano' %>: <%= post.createdAt %></span>
+						<% if (post.updatedAt) { %><span class="news-post-card__date">Zaktualizowano: <%= post.updatedAt %></span><% } %>
+					</div>
 					<div class="news-post-card__tags">
 						<div class="news-post-card__tags-list">
 							<% post.tags.forEach(tag => { %><a href="/aktualnosci/<%= tag.slug %>" class="panel pill news-tag"><%= tag.label %></a><% }) %>

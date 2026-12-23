@@ -284,7 +284,7 @@ p {
 	color: var(--text-muted);
 }
 
-.panel, .prose pre, .prose blockquote, .docs-table, .docs-alert {
+.panel, .prose pre, .prose blockquote, .docs-table, .docs-alert, .news-timeline li {
 	border: 1px solid var(--border);
 	border-radius: var(--radius);
 	background: var(--glass-bg);
