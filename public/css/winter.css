@@ -7,7 +7,7 @@
 		--bg: #060e1b;
 		--bg-alt: #0a1626;
 		--card: #0f2034;
-		--glass-bg: #0e2035b3;
+		--glass-bg: #0c1c30eb;
 		--glass-bg-strong: #0b192bf2;
 		--border: #a4d8ff26;
 		--border-strong: #a4d8ff4d;
@@ -33,7 +33,6 @@
 		display: block;
 		overflow: hidden;
 		background:
-			var(--landscape, none),
 			radial-gradient(ellipse 52% 55% at 63% -10%, #45ffd932, transparent),
 			radial-gradient(ellipse 38% 65% at 91% -20%, #49bbff33, transparent);
 		pointer-events: none;
@@ -57,18 +56,92 @@
 		opacity: .55;
 	}
 
-	[data-theme="winter"] body[data-page="home"] {
-		--landscape-height: min(clamp(108px, 11vw, 200px), 16svh);
-		--mast-position: 50%;
-		--landscape: url('/images/meshcore/winter.svg') var(--mast-position) bottom / max(100%, 980px) var(--landscape-height) no-repeat;
+	[data-theme="winter"] body[data-page="docs"] #snow::before {
+		opacity: .15;
+	}
+
+	[data-theme="winter"] body[data-page="docs"] #snow::after {
+		opacity: .25;
+	}
+
+	[data-theme="winter"] :is(.panel, .prose pre, .prose blockquote, .docs-table, .docs-alert, .docs-schematic--transparent, .news-timeline li, .btn--secondary, .map-glass, #nav, #footer) {
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+
+	[data-theme="winter"] #nav:not(.nav--open) {
+		background: rgba(8, 18, 33, var(--nav-level));
+	}
+
+	[data-theme="winter"] body:has(#docs-layout) #nav:not(.nav--open) {
+		background: rgb(8, 18, 33);
+	}
+
+	[data-theme="winter"] #outro #footer {
+		background: var(--glass-bg-strong);
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+
+	[data-theme="winter"] .btn--secondary {
+		background: var(--bg-alt);
+	}
+
+	[data-theme="winter"] .btn--secondary:hover {
+		background: var(--card);
+	}
+
+	[data-theme="winter"] .news-timeline::before {
+		background: linear-gradient(#8be6ef, var(--border-strong) 12%, var(--border-strong) 88%, #8be6ef);
+	}
+
+	[data-theme="winter"] .news-timeline h3 {
+		border-color: #8be6ef59;
+		box-shadow: 0 0 24px #4ccaff33;
+	}
+
+	[data-theme="winter"] .news-timeline h3::before {
+		margin-right: 8px;
+		color: #a4ebff;
+		font-weight: 400;
+		content: '\2744\fe0e' / '';
+	}
+
+	[data-theme="winter"] .news-timeline li {
+		--bulb: var(--red-bright);
+	}
+
+	[data-theme="winter"] .news-timeline li:nth-child(3n + 2) {
+		--bulb: #ffc857;
+	}
+
+	[data-theme="winter"] .news-timeline li:nth-child(3n) {
+		--bulb: var(--signal);
+	}
+
+	[data-theme="winter"] .news-timeline li::before {
+		background: var(--bulb);
+		box-shadow: 0 0 0 4px var(--bg), 0 0 14px 4px color-mix(in srgb, var(--bulb) 40%, transparent);
 	}
 
 	[data-theme="winter"] #hero {
+		--landscape-height: min(clamp(108px, 11vw, 200px), 16svh);
 		display: grid;
 		align-items: center;
 		min-height: 100svh;
 		padding-top: calc(var(--nav-h) + 32px);
 		padding-bottom: var(--landscape-height);
+	}
+
+	[data-theme="winter"] #hero::before {
+		position: absolute;
+		inset: auto 0 0;
+		height: var(--landscape-height);
+		background: url('/images/meshcore/winter.svg') center bottom / max(100%, 980px) 100% no-repeat;
+		-webkit-mask-image: linear-gradient(#000 55%, transparent);
+		mask-image: linear-gradient(#000 55%, transparent);
+		pointer-events: none;
+		content: '';
 	}
 
 	[data-theme="winter"] #hero__inner {
@@ -92,16 +165,32 @@
 		color: #8be6ef;
 	}
 
-	[data-theme="winter"] #hero .btn--secondary {
-		background: var(--bg-alt);
-	}
-
-	[data-theme="winter"] #hero .btn--secondary:hover {
-		background: var(--card);
-	}
-
 	[data-theme="winter"] #hero .stat {
 		background: var(--glass-bg-strong);
+	}
+
+	@media (max-width: 800px) {
+		[data-theme="winter"] .news-timeline h3 {
+			box-shadow: none;
+		}
+
+		[data-theme="winter"] .news-timeline h3::before {
+			position: absolute;
+			top: 50%;
+			left: -24px;
+			display: grid;
+			place-items: center;
+			box-sizing: border-box;
+			width: 26px;
+			height: 26px;
+			margin: 0;
+			border: 1px solid #8be6ef59;
+			border-radius: 50%;
+			background: var(--bg-alt);
+			font-size: 14px;
+			line-height: 1;
+			transform: translate(-50%, -50%);
+		}
 	}
 
 	@media (max-width: 880px) {
@@ -113,11 +202,9 @@
 		[data-theme="winter"] #mesh-map-glass {
 			background: #060e1bb3;
 		}
-	}
 
-	@media (max-width: 490px) {
-		[data-theme="winter"] body[data-page="home"] {
-			--mast-position: calc(50% + 50vw - 16px);
+		[data-theme="winter"] #hero {
+			padding-bottom: calc(var(--landscape-height) + 28px);
 		}
 	}
 }
@@ -131,10 +218,9 @@
 		animation: snowfall 19s linear -6s infinite;
 	}
 
-	[data-theme="winter"] body[data-page="home"]::after {
-		position: fixed;
-		z-index: -1;
-		left: var(--mast-position);
+	[data-theme="winter"] #hero::after {
+		position: absolute;
+		left: 50%;
 		bottom: calc(var(--landscape-height) * 155 / 176);
 		width: calc(var(--landscape-height) * .42);
 		aspect-ratio: 1;

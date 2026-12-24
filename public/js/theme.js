@@ -1,38 +1,50 @@
-const storageKey = 'meshcore.theme';
-const toggle = document.getElementById('nav__winter');
+(() => {
+	const storageKey = 'meshcore.theme';
+	const root = document.documentElement;
 
-const applyTheme = theme => {
-	const winter = theme !== 'classic';
-	document.documentElement.dataset.theme = winter ? 'winter' : 'classic';
-	toggle.setAttribute('aria-pressed', String(winter));
-	toggle.title = winter ? 'Przełącz na motyw klasyczny' : 'Włącz motyw zimowy';
-};
+	const syncToggle = () => {
+		const toggle = document.getElementById('nav__winter');
+		if (!toggle) return;
+		const winter = root.dataset.theme === 'winter';
+		toggle.setAttribute('aria-pressed', String(winter));
+		toggle.title = winter ? 'Przełącz na motyw klasyczny' : 'Włącz motyw zimowy';
+	};
 
-const restoreTheme = () => {
-	let theme;
-	try {
-		theme = localStorage.getItem(storageKey);
-	} catch {
-		theme = document.documentElement.dataset.theme;
-	}
-	applyTheme(theme);
-};
+	const applyTheme = theme => {
+		root.dataset.theme = theme === 'classic' ? 'classic' : 'winter';
+		syncToggle();
+	};
 
-restoreTheme();
-toggle.hidden = false;
-toggle.addEventListener('click', () => {
-	const theme = document.documentElement.dataset.theme === 'winter' ? 'classic' : 'winter';
-	applyTheme(theme);
-	try {
-		localStorage.setItem(storageKey, theme);
-	} catch (error) {
-		console.warn('Nie udało się zapisać motywu.', error);
-	}
-});
+	const restoreTheme = () => {
+		let theme;
+		try {
+			theme = localStorage.getItem(storageKey);
+		} catch {
+			theme = root.dataset.theme;
+		}
+		applyTheme(theme);
+	};
 
-window.addEventListener('storage', event => {
-	if (event.key === storageKey || event.key === null) restoreTheme();
-});
-window.addEventListener('pageshow', event => {
-	if (event.persisted) restoreTheme();
-});
+	const toggleTheme = () => {
+		const theme = root.dataset.theme === 'winter' ? 'classic' : 'winter';
+		applyTheme(theme);
+		try {
+			localStorage.setItem(storageKey, theme);
+		} catch (error) {
+			console.warn('Nie udało się zapisać motywu.', error);
+		}
+	};
+
+	restoreTheme();
+
+	document.addEventListener('DOMContentLoaded', () => {
+		syncToggle();
+		document.getElementById('nav__winter')?.addEventListener('click', toggleTheme);
+	});
+	window.addEventListener('storage', event => {
+		if (event.key === storageKey || event.key === null) restoreTheme();
+	});
+	window.addEventListener('pageshow', event => {
+		if (event.persisted) restoreTheme();
+	});
+})();

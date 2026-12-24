@@ -9,7 +9,7 @@ const seo = buildSeo(domain, { ...locals, title });
 	<meta name="theme-color" content="<%= locals.themeColor || defaultThemeColor %>">
 
 	<!-- JavaScript -->
-	<script type="module" src="/js/theme.js" blocking="render"></script>
+	<script src="/js/theme.js"></script>
 	<script src="<%= cdn %>/js/progressbar.js" crossorigin defer></script>
 
 	<!-- Icons & manifest -->
@@ -61,7 +61,7 @@ const seo = buildSeo(domain, { ...locals, title });
 				<a href="/discord" class="btn btn--primary" id="nav__links-cta" target="_blank" title="Dołącz do naszego serwera Discord" rel="noopener">Serwer Discord</a>
 			</nav>
 			<a href="/discord" class="btn btn--primary btn--sm" id="nav__cta" target="_blank" title="Dołącz do naszego serwera Discord" rel="noopener">Serwer Discord</a>
-			<button id="nav__winter" type="button" aria-label="Motyw zimowy" aria-pressed="true" hidden>
+			<button id="nav__winter" type="button" aria-label="Motyw zimowy" aria-pressed="true">
 				<svg viewBox="0 0 24 24" aria-hidden="true">
 					<path d="M12 1v22M9 4l3 3 3-3M9 20l3-3 3 3M2.5 6.5l19 11M3.6 10.6l4.1-1.1-1.1-4.1M17.4 18.6l-1.1-4.1 4.1-1.1M2.5 17.5l19-11M3.6 13.4l4.1 1.1-1.1 4.1M17.4 5.4l-1.1 4.1 4.1 1.1"></path>
 				</svg>

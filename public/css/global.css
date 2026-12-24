@@ -701,8 +701,14 @@ select.form-control option {
 	stroke-linecap: round;
 }
 
-#nav__winter:not([hidden]) {
+#nav__winter {
 	display: inline-flex;
+}
+
+@media (scripting: none) {
+	#nav__winter {
+		display: none;
+	}
 }
 
 #nav__winter svg {

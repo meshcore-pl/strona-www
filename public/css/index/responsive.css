@@ -98,6 +98,13 @@
 		font-size: 9px;
 	}
 
+	#hero__map-tools {
+		position: static;
+		align-items: center;
+		gap: 12px;
+		margin-top: 16px;
+	}
+
 	.about, #profile, #cta__inner {
 		gap: 44px;
 		grid-template-columns: 1fr;

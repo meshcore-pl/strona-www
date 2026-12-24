@@ -350,7 +350,11 @@ a.news-source--spolecznosc:hover {
 	}
 
 	.news-timeline h3 {
-		margin: 24px 0 20px;
+		margin: 28px 0 12px 30px;
+		padding: 0;
+		border: 0;
+		background: none;
+		box-shadow: none;
 	}
 
 	.news-timeline ul:nth-of-type(n) > li:nth-child(n) {
