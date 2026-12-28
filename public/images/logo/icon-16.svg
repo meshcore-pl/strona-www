@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 16 16" role="img" aria-label="MeshCore Polska">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 16 16" role="img" aria-label="MeshCore Polska">
 	<rect id="background" width="16" height="16" rx="3" fill="#14171f"/>
 	<g id="mc" fill="#fff">
 		<path id="m" d="M1 2H3V3H4V4H5V3H6V2H8V7H6V5H5V6H4V5H3V7H1Z"/>

@@ -44,6 +44,11 @@ Bez odpowiedniej zgody nie używaj ich w sposób sugerujący, że reprezentujesz
 - [Ikona dla Androida i PWA, 512 × 512 px (PNG)](/images/logo/android-chrome-512x512.png)
 - [Ikona bez zaokrągleń, 512 × 512 px (PNG)](/images/logo/maskable-512x512.png)
 
+**Ikona w pełnej jakości**
+
+- [Ikona wektorowa (SVG)](/images/logo/icon.svg)
+- [Ikona 1024 × 1024 px (PNG)](/images/logo/icon-1024x1024.png)
+
 **Znak graficzny**
 
 - [Znak MCPL bez marginesów, 143 × 102 px (PNG)](/images/logo/mark.png)
