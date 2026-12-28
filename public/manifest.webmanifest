@@ -1,11 +1,13 @@
 {
+	"id": "/",
 	"name": "MeshCore Polska",
 	"short_name": "MeshCore PL",
-	"description": "Ogólnopolska społeczność sieci mesh MeshCore, czyli komunikacji radiowej LoRa działającej bez internetu i GSM.",
+	"description": "Wysyłaj wiadomości drogą radiową, bez internetu i sieci komórkowej. Dołącz do ogólnopolskiej społeczności MeshCore, która buduje sieć mesh opartą na technologii LoRa.",
 	"lang": "pl",
 	"start_url": "/",
+	"scope": "/",
 	"display": "standalone",
-	"background_color": "#95010b",
+	"background_color": "#14171f",
 	"theme_color": "#95010b",
 	"icons": [
 		{
@@ -17,6 +19,30 @@
 			"src": "/images/logo/android-chrome-512x512.png",
 			"sizes": "512x512",
 			"type": "image/png"
+		},
+		{
+			"src": "/images/logo/maskable-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "maskable"
+		}
+	],
+	"shortcuts": [
+		{
+			"name": "Generator regionów",
+			"url": "/generator-regionow"
+		},
+		{
+			"name": "Generator nazw",
+			"url": "/generator-nazw"
+		},
+		{
+			"name": "Statystyki",
+			"url": "/statystyki"
+		},
+		{
+			"name": "Aktualności",
+			"url": "/aktualnosci"
 		}
 	]
 }

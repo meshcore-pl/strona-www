@@ -7,8 +7,8 @@
 		--bg: #060e1b;
 		--bg-alt: #0a1626;
 		--card: #0f2034;
-		--glass-bg: #0c1c30eb;
-		--glass-bg-strong: #0b192bf2;
+		--glass-bg: linear-gradient(160deg, #a4d8ff1c, #a4d8ff08 45%, transparent 75%), #0c1c30d9;
+		--glass-bg-strong: #0b192be0;
 		--border: #a4d8ff26;
 		--border-strong: #a4d8ff4d;
 		--text: #f1f8ff;
@@ -41,7 +41,7 @@
 	[data-theme="winter"] #snow::before, [data-theme="winter"] #snow::after {
 		position: absolute;
 		inset: calc(-1 * var(--tile)) -24px 0;
-		background: url('/images/meshcore/snow.svg') repeat 0 0 / var(--tile) var(--tile);
+		background: url('/images/winter/snow.svg') repeat 0 0 / var(--tile) var(--tile);
 		content: '';
 	}
 
@@ -78,17 +78,15 @@
 	}
 
 	[data-theme="winter"] #outro #footer {
-		background: var(--glass-bg-strong);
-		-webkit-backdrop-filter: none;
-		backdrop-filter: none;
+		background: linear-gradient(180deg, #0b192bad, #0b192bcc);
 	}
 
 	[data-theme="winter"] .btn--secondary {
-		background: var(--bg-alt);
+		background: #a4d8ff14;
 	}
 
 	[data-theme="winter"] .btn--secondary:hover {
-		background: var(--card);
+		background: #a4d8ff29;
 	}
 
 	[data-theme="winter"] .news-timeline::before {
@@ -137,7 +135,7 @@
 		position: absolute;
 		inset: auto 0 0;
 		height: var(--landscape-height);
-		background: url('/images/meshcore/winter.svg') center bottom / max(100%, 980px) 100% no-repeat;
+		background: url('/images/winter/winter.svg') center bottom / max(100%, 980px) 100% no-repeat;
 		-webkit-mask-image: linear-gradient(#000 55%, transparent);
 		mask-image: linear-gradient(#000 55%, transparent);
 		pointer-events: none;
@@ -211,11 +209,11 @@
 
 @media screen and (prefers-reduced-motion: no-preference) {
 	[data-theme="winter"] #snow::before {
-		animation: snowfall 28s linear infinite;
+		animation: snowfall 28s linear infinite, snowdrift 7s ease-in-out infinite alternate;
 	}
 
 	[data-theme="winter"] #snow::after {
-		animation: snowfall 19s linear -6s infinite;
+		animation: snowfall 19s linear -6s infinite, snowdrift 5s ease-in-out -2s infinite alternate;
 	}
 
 	[data-theme="winter"] #hero::after {
@@ -243,15 +241,17 @@
 }
 
 @keyframes snowfall {
-	25% {
-		transform: translate(18px, calc(var(--tile) * .25));
-	}
-
-	75% {
-		transform: translate(-18px, calc(var(--tile) * .75));
-	}
-
-	100% {
+	to {
 		transform: translateY(var(--tile));
+	}
+}
+
+@keyframes snowdrift {
+	from {
+		translate: -18px;
+	}
+
+	to {
+		translate: 18px;
 	}
 }

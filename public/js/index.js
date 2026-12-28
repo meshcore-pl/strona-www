@@ -1,10 +1,19 @@
 const animateCount = (el, target) => {
+	const show = value => {
+		el.textContent = Math.round(value).toLocaleString('pl-PL');
+	};
+
+	if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		show(target);
+		return;
+	}
+
 	const duration = 900;
 	const start = performance.now();
 
 	const tick = now => {
 		const progress = Math.min((now - start) / duration, 1);
-		el.textContent = Math.round(target * progress).toLocaleString('pl-PL');
+		show(target * progress);
 		if (progress < 1) requestAnimationFrame(tick);
 	};
 

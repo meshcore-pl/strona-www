@@ -627,30 +627,11 @@ select.form-control option {
 }
 
 #nav__brand {
-	display: flex;
-	align-items: center;
-	gap: 10px;
 	min-width: 0;
-	color: #fefefe;
-	font-size: var(--fs-lg);
-	font-weight: 800;
-	font-style: italic;
-	letter-spacing: -.01em;
-	text-decoration: none;
-	text-transform: uppercase;
 }
 
-#nav__brand span {
-	white-space: nowrap;
-}
-
-#nav__brand:hover {
-	text-decoration: none;
-}
-
-#nav__brand strong {
-	color: var(--red-bright);
-	font-weight: 800;
+#nav__logo {
+	height: auto;
 }
 
 #nav__right, #nav-menu {
@@ -781,17 +762,12 @@ select.form-control option {
 		padding-block: 10px;
 	}
 
-	#nav__brand {
-		gap: 8px;
-		font-size: var(--fs-md);
-	}
-
 	#nav__logo {
-		width: 39px;
-		height: 28px;
+		width: 225px;
 	}
 
 	#nav__right {
+		flex-shrink: 0;
 		gap: 10px;
 	}
 
@@ -808,13 +784,6 @@ select.form-control option {
 	#nav__links-cta {
 		display: inline-flex;
 		margin-top: 6px;
-	}
-}
-
-@media (max-width: 355px) {
-	#nav__brand span {
-		white-space: normal;
-		line-height: 1.1;
 	}
 }
 

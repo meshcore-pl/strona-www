@@ -675,12 +675,18 @@
 		controls.hidden = false;
 	}
 
+	const MIN_FRAME_MS = 9.5;
 	let lastTime = 0;
 	let spawnTimer = 400;
 	let frameId = 0;
 	let isVisible = true;
 
 	const tick = time => {
+		if (time - lastTime < MIN_FRAME_MS) {
+			frameId = requestAnimationFrame(tick);
+			return;
+		}
+
 		const dt = Math.min(time - lastTime || 16, 50);
 		lastTime = time;
 
@@ -741,8 +747,8 @@
 	};
 
 	new ResizeObserver(() => scheduleResize(resize)).observe(canvas);
-	new IntersectionObserver(([entry]) => {
-		isVisible = entry.isIntersecting;
+	new IntersectionObserver(entries => {
+		isVisible = entries.at(-1).isIntersecting;
 		if (isVisible && !frameId && staticLayer) {
 			lastTime = 0;
 			frameId = requestAnimationFrame(tick);

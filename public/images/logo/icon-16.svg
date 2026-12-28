@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 16 16" role="img" aria-label="MeshCore Polska">
+	<rect id="background" width="16" height="16" rx="3" fill="#14171f"/>
+	<g id="mc" fill="#fff">
+		<path id="m" d="M1 2H3V3H4V4H5V3H6V2H8V7H6V5H5V6H4V5H3V7H1Z"/>
+		<path id="c" d="M9 2H15V3H11V6H15V7H9Z"/>
+	</g>
+	<g id="pl" fill="#e30f35">
+		<path id="p" fill-rule="evenodd" d="M1 9H8V12H3V14H1ZM3 10V11H6V10Z"/>
+		<path id="l" d="M9 9H11V13H15V14H9Z"/>
+	</g>
+</svg>
