@@ -3,7 +3,7 @@ title: Lista zmian na stronie
 description: Historia aktualizacji strony meshcorepolska.org, wersja po wersji - nowe funkcje, poprawki i zmiany w kodzie oraz treści.
 canonical: /dokumentacja/spolecznosc/lista-zmian
 createdAt: 2.08.2026
-updatedAt: 23.12.2026
+updatedAt: 28.12.2026
 themeColor: '#10131b'
 ---
 
@@ -13,6 +13,19 @@ Zmiany dotyczące `mapa.meshcorepolska.org` znajdziesz osobno: kliknij ikonę `i
 
 > [!TIP]
 > Jeśli po aktualizacji strona nie wyświetla się poprawnie, wykonaj twarde odświeżenie kombinacją `CTRL + F5`.
+
+## v1.12.1 (28.12.2026)
+> [!NOTE]
+> To najprawdopodobniej ostatnia aktualizacja tej witryny w 2026 roku.
+
+1. Odświeżono logo i ikony. Są lżejsze, ostre na każdym ekranie i czytelne na białym tle. Nowe pliki znajdziesz w [materiałach graficznych](https://meshcorepolska.org/dokumentacja/spolecznosc/materialy-graficzne).
+2. Poprawiono wygląd motywu zimowego i animację śniegu.
+3. Dodano skróty i lepiej dopasowaną ikonę dla strony zainstalowanej jako aplikacja.
+4. Zoptymalizowano wizualizację sieci na stronie głównej.
+5. Dodano krajobraz na stronie głównej również w klasycznym motywie: góry, las, jezioro i maszty połączone siecią.
+6. Dodano baner do [Podsumowania roku 2026](https://meshcorepolska.org/aktualnosci/spolecznosc/podsumowanie-roku-2026).
+7. Zaktualizowano politykę prywatności (przechowywanie logów) i zależności backendu.
+8. Inne drobne poprawki.
 
 ## v1.12.0 (23.12.2026)
 1. Aktualności

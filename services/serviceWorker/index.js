@@ -5,8 +5,8 @@ import sitePages from '../../content/pages.js';
 
 const PUBLIC_DIR = path.join(import.meta.dirname, '../../public');
 const TEMPLATE_PATH = path.join(import.meta.dirname, 'worker.js');
-const PRECACHE_DIRS = ['css', 'js', 'images/logo', 'images/meshcore', 'images/winter'];
-const EXTRA_FILES = ['favicon.ico', 'icons.svg', 'images/checkbox-check.svg'];
+const PRECACHE_DIRS = ['css', 'js', 'images/logo', 'images/meshcore', ...(process.env.WINTER_THEME === 'false' ? [] : ['images/winter'])];
+const EXTRA_FILES = ['favicon.ico', 'icons.svg', 'images/checkbox-check.svg', 'images/landscape.svg'];
 const EXCLUDED_RE = /\.(map|md|txt)$|(^|\/)LICENSE[^/]*$|\.LICENSE$|\/public\/(css|js)\/test\.(css|js)$|\/images\/logo\/((?!(logo-horizontal|wordmark)-dark-bg\.svg$)[^/]+\.svg|(app-logo-192x192|mark)\.png)$/;
 
 const ENDPOINTS = { serviceWorker: '/service-worker.js', manifest: '/manifest.webmanifest', offline: '/offline', regions: '/api/v1/regions' };

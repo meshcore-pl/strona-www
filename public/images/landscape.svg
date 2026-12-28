@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 176" preserveAspectRatio="none" opacity=".72">
+	<defs>
+		<radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(640 0 0 108 800 112)">
+			<stop offset="0" stop-color="#e01230" stop-opacity=".42"/>
+			<stop offset=".45" stop-color="#e01230" stop-opacity=".16"/>
+			<stop offset="1" stop-color="#e01230" stop-opacity="0"/>
+		</radialGradient>
+		<linearGradient id="rim" x2="1600" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#94a6cc" stop-opacity=".16"/>
+			<stop offset=".3" stop-color="#94a6cc" stop-opacity=".22"/>
+			<stop offset=".5" stop-color="#ff3352" stop-opacity=".75"/>
+			<stop offset=".7" stop-color="#94a6cc" stop-opacity=".22"/>
+			<stop offset="1" stop-color="#94a6cc" stop-opacity=".16"/>
+		</linearGradient>
+		<linearGradient id="far" x2="0" y2="1">
+			<stop offset="0" stop-color="#2c3448"/>
+			<stop offset="1" stop-color="#1c212e"/>
+		</linearGradient>
+		<linearGradient id="mid" x2="0" y2="1">
+			<stop offset="0" stop-color="#262d3e"/>
+			<stop offset="1" stop-color="#1a1f2b"/>
+		</linearGradient>
+		<linearGradient id="hill" x2="0" y2="1">
+			<stop offset="0" stop-color="#242b3b"/>
+			<stop offset="1" stop-color="#1b202c"/>
+		</linearGradient>
+		<linearGradient id="mist" x2="0" y2="1">
+			<stop offset="0" stop-color="#8d9cc4" stop-opacity="0"/>
+			<stop offset="1" stop-color="#8d9cc4" stop-opacity=".2"/>
+		</linearGradient>
+		<linearGradient id="lake">
+			<stop offset="0" stop-color="#2b3449" stop-opacity="0"/>
+			<stop offset=".28" stop-color="#36334a"/>
+			<stop offset=".5" stop-color="#7a1c33"/>
+			<stop offset=".72" stop-color="#36334a"/>
+			<stop offset="1" stop-color="#2b3449" stop-opacity="0"/>
+		</linearGradient>
+		<linearGradient id="shore" x2="0" y2="1">
+			<stop offset="0" stop-color="#1d2536"/>
+			<stop offset="1" stop-color="#141a27"/>
+		</linearGradient>
+		<radialGradient id="light">
+			<stop offset="0" stop-color="#ff5279"/>
+			<stop offset=".22" stop-color="#ff3352" stop-opacity=".55"/>
+			<stop offset="1" stop-color="#ff3352" stop-opacity="0"/>
+		</radialGradient>
+		<radialGradient id="lamp">
+			<stop offset="0" stop-color="#ffc46b" stop-opacity=".5"/>
+			<stop offset="1" stop-color="#ffc46b" stop-opacity="0"/>
+		</radialGradient>
+		<path id="fir" d="M0-46l-4 12 2-1-5 11 4-2-7 12 5-2-8 13 12-2v5h2v-5l12 2-8-13 5 2-7-12 4 2-5-11 2 1z"/>
+		<g id="grove">
+			<use href="#fir" transform="translate(0 1) scale(.7)"/>
+			<use href="#fir" transform="translate(14 2)"/>
+			<use href="#fir" transform="translate(28 1) scale(.6)"/>
+			<use href="#fir" transform="translate(41 2) scale(.86)"/>
+			<use href="#fir" transform="translate(55 1) scale(.52)"/>
+			<use href="#fir" transform="translate(70 2) scale(.76)"/>
+			<use href="#fir" transform="translate(87 1) scale(.48)"/>
+		</g>
+		<g id="copse">
+			<use href="#fir" transform="translate(0 1) scale(.52)"/>
+			<use href="#fir" transform="translate(12 2) scale(.84)"/>
+			<use href="#fir" transform="translate(26 1) scale(.64)"/>
+			<use href="#fir" transform="translate(48 1) scale(.46)"/>
+		</g>
+		<g id="mast" fill="none" stroke="#99a1b5" stroke-linejoin="round">
+			<path d="M-5 40L0 0 5 40M-5 40L4 30-3 20 2 10 0 0"/>
+			<circle r="7" fill="url(#light)" stroke="none"/>
+			<circle r="1.7" fill="#ff3352" stroke="none"/>
+		</g>
+	</defs>
+	<path fill="url(#glow)" d="M0 0h1600v176H0z"/>
+	<path fill="url(#far)" stroke="url(#rim)" d="M-2 49L18 40 40 32 62 26 79 34 111 51 128 58 152 49 188 37 212 32 230 41 258 51 296 64 350 52 372 44 396 51 413 60 452 74 474 67 502 64 520 58 542 64 566 74 604 86 668 76 742 96 800 100 872 95 894 87 940 74 1002 86 1039 70 1086 54 1125 64 1170 76 1198 68 1234 50 1262 40 1303 56 1346 68 1384 49 1403 45 1424 34 1442 37 1502 60 1521 49 1566 30 1602 43V178H-2z"/>
+	<path fill="#434e6a" opacity=".6" d="M62 26l17 8 32 17-19 3-6-6-9 8-3-10-10 5 3-12zM212 32l18 9 28 10 20 5-25 2-8-6-13 8-4-9-13 5 4-12zM372 44l24 7 17 9 19 5-23 2-7-5-12 7-4-8-12 4 4-11zM520 58l22 6 24 10 21 8-25 3-9-6-13 8-4-10-13 5 4-12zM668 76l53 12-20 1-6-3-11 4-3-4-11 2 3-6zM940 74l-46 13 17 1 6-3 9 4 3-5 9 3-3-7zM1086 54l-47 16-12 4 23 3 7-5 11 6 4-8 12 4-4-10zM1262 40l-28 10-15 9-21 9 24 3 8-7 13 9 3-11 13 6-3-14zM1424 34l-21 11-19 4-20 10 23 3 7-7 12 9 4-10 12 5-4-13zM1566 30l-45 19 17 2 6-5 8 7 3-8 9 4-2-9z"/>
+	<path fill="none" stroke="#ff3352" stroke-dasharray="2 5" stroke-linecap="round" opacity=".55" d="M338 36Q569 19 800 21 946 19 1092 70 1194 36 1296 40"/>
+	<use href="#mast" x="338" y="36" opacity=".8"/>
+	<use href="#mast" transform="translate(1092 70) scale(.6)" opacity=".8"/>
+	<use href="#mast" x="1296" y="40" opacity=".8"/>
+	<path fill="url(#mid)" stroke="url(#rim)" stroke-opacity=".45" d="M-2 85L24 80 66 74 96 70 122 73 140 79 204 92 246 85 294 81 338 74 356 77 403 87 470 104 566 92 629 102 690 116 756 120 800 120 918 114 961 108 1010 96 1092 90 1144 97 1190 106 1231 98 1254 88 1296 80 1341 87 1410 100 1454 90 1512 76 1555 81 1602 88V178H-2z"/>
+	<path fill="#343d53" opacity=".6" d="M96 70l26 3 18 6 45 9-34 2-11-5-17 6-5-7-18 4 5-9zM338 74l18 3 47 10 20 5-32 2-10-4-17 6-6-7-17 3 6-9zM566 92l63 10 20 8-31 2-10-5-17 6-5-7-17 4 5-9zM1010 96l-49 12h-19l26 1 8-3 14 4 4-5 13 3-4-6zM1296 80l-42 8-23 10-19 2 32 3 10-5 17 6 5-8 17 4-5-10zM1512 76l-58 14-28 8 32 2 11-5 17 7 5-9 18 5-6-11z"/>
+	<path fill="url(#hill)" stroke="url(#rim)" stroke-opacity=".6" d="M-2 102L58 108 120 113 194 108 236 107 318 115 352 119 470 112 507 117 580 124 618 118 676 109 704 101 748 90 766 87 784 80H816L830 85 850 89 870 96 896 100 920 108 978 118 1080 114 1186 122 1300 109 1412 119 1512 110 1602 116V178H-2z"/>
+	<path fill="#3d4760" opacity=".6" d="M784 81l-18 7-18 2-44 11-28 8h20l12-4 6 7 20-11 6 8 18-14 6 7 12-11zM816 81l14 5 20 3 20 7 26 4 24 8h-18l-12-4-6 7-18-10-6 7-16-13-6 6-14-11z"/>
+	<g fill="none" stroke="#d5d9e4" stroke-width="1.5" stroke-linejoin="round">
+		<path d="M792 82l8-61 8 61m-16 0 14-15-10-15 6-16-2-15"/>
+		<path stroke="#ff5a73" stroke-linecap="round" d="M792 15q-6 6 0 12m16-12q6 6 0 12m-21-17q-11 11 0 22m26-22q11 11 0 22"/>
+	</g>
+	<circle cx="800" cy="21" r="20" fill="url(#light)"/>
+	<circle cx="800" cy="21" r="2.8" fill="#ffb5bd"/>
+	<path fill="url(#mist)" d="M0 96h1600v44H0z"/>
+	<g fill="#151b28">
+		<path d="M0 120C120 126 220 133 340 134S560 138 700 139H900C1040 139 1180 137 1290 133S1500 124 1600 119V176H0z"/>
+		<use href="#grove" transform="translate(150 130) scale(.62)"/>
+		<use href="#copse" transform="translate(222 132) scale(.6)"/>
+		<use href="#grove" transform="translate(262 133) scale(.55)"/>
+		<use href="#grove" transform="translate(328 135) scale(.6)"/>
+		<use href="#copse" transform="translate(396 136) scale(.6)"/>
+		<use href="#grove" transform="translate(436 137) scale(.5)"/>
+		<use href="#copse" transform="translate(496 138) scale(.5)"/>
+		<use href="#copse" transform="translate(588 139) scale(.42)"/>
+		<use href="#copse" transform="translate(640 139) scale(.34)"/>
+		<use href="#copse" transform="translate(962 139) scale(-.34 .34)"/>
+		<use href="#grove" transform="translate(1026 139) scale(-.42 .42)"/>
+		<use href="#copse" transform="translate(1068 139) scale(-.5 .5)"/>
+		<use href="#grove" transform="translate(1130 138) scale(-.52 .52)"/>
+		<use href="#copse" transform="translate(1172 137) scale(-.6 .6)"/>
+		<use href="#grove" transform="translate(1238 136) scale(-.6 .6)"/>
+		<use href="#copse" transform="translate(1282 134) scale(-.66 .66)"/>
+		<use href="#grove" transform="translate(1352 132) scale(-.62 .62)"/>
+		<use href="#grove" transform="translate(1420 128) scale(-.66 .66)"/>
+	</g>
+	<path fill="url(#lake)" d="M452 151C520 143 640 141 800 141S1080 143 1148 151C1090 163 960 170 800 170S510 163 452 151z"/>
+	<ellipse cx="800" cy="154" rx="16" ry="14" fill="url(#light)" opacity=".7"/>
+	<path fill="none" stroke="#b9c4e0" stroke-linecap="round" opacity=".3" d="M520 150h46m22 5h70m-96 4h38m92-12h54m-40 10h60m-10 6h42m30-15h60m-32 7h84m-60 6h44m46-14h62m-20 7h50m-104 4h34"/>
+	<path fill="none" stroke="#ff7088" stroke-linecap="round" opacity=".7" d="M793 146h14m-20 5h20m-10 5h18m-24 5h16"/>
+	<circle cx="566" cy="138" r="17" fill="url(#lamp)"/>
+	<path fill="#0d111a" d="M552 143v-7l-3 1 11-9 5 4v-3h3v5l7 3-3-1v7z"/>
+	<path fill="#ffc46b" d="M556 137h3v3h-3zm7 0h3v3h-3z"/>
+	<path fill="url(#shore)" d="M0 134C90 138 170 146 270 152S420 157 500 163 690 171 800 171 1030 169 1110 162 1240 156 1340 151 1510 137 1600 132V176H0z"/>
+	<g fill="#0b0f18">
+		<use href="#grove" transform="translate(-6 137) scale(1.5)"/>
+		<use href="#copse" transform="translate(118 145) scale(1.25)"/>
+		<use href="#grove" transform="translate(186 150) scale(1.05)"/>
+		<use href="#copse" transform="translate(290 154) scale(.95)"/>
+		<use href="#copse" transform="translate(362 158) scale(.75)"/>
+		<use href="#grove" transform="translate(1606 135) scale(-1.5 1.5)"/>
+		<use href="#copse" transform="translate(1476 142) scale(-1.3 1.3)"/>
+		<use href="#grove" transform="translate(1404 149) scale(-1.05 1.05)"/>
+		<use href="#copse" transform="translate(1292 155) scale(-.95 .95)"/>
+		<use href="#copse" transform="translate(1212 160) scale(-.75 .75)"/>
+	</g>
+	<g fill="#06080d">
+		<use href="#grove" transform="translate(30 180) scale(1.05)"/>
+		<use href="#copse" transform="translate(150 182) scale(.9)"/>
+		<use href="#grove" transform="translate(232 182) scale(.78)"/>
+		<use href="#grove" transform="translate(338 183) scale(.66)"/>
+		<use href="#copse" transform="translate(424 183) scale(.6)"/>
+		<use href="#copse" transform="translate(500 184) scale(.5)"/>
+		<use href="#copse" transform="translate(1108 184) scale(-.5 .5)"/>
+		<use href="#copse" transform="translate(1180 183) scale(-.6 .6)"/>
+		<use href="#grove" transform="translate(1268 183) scale(-.66 .66)"/>
+		<use href="#grove" transform="translate(1372 182) scale(-.78 .78)"/>
+		<use href="#copse" transform="translate(1452 182) scale(-.9 .9)"/>
+		<use href="#grove" transform="translate(1572 180) scale(-1.05 1.05)"/>
+	</g>
+</svg>

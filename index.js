@@ -40,6 +40,7 @@ app.set('view engine', 'ejs');
 app.locals.domain = `${DOMAIN}${isProd ? '' : `:${PORT}`}`;
 app.locals.cdn = CDN_SEFINEK_URL;
 app.locals.playBanner = FLASHER_PLAY_BANNER;
+app.locals.winterTheme = process.env.WINTER_THEME !== 'false';
 const [releaseVersion, buildMetadata] = version.split('+');
 const buildDate = (/^(\d{4})(\d{2})(\d{2})$/).exec(buildMetadata || '');
 app.locals.v = releaseVersion;

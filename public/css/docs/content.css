@@ -113,3 +113,16 @@
 .docs-image-actions {
 	text-align: center;
 }
+
+.docs-gallery {
+	text-align: center;
+}
+
+.docs-gallery img {
+	margin-inline: 4px;
+}
+
+#brand-icon img {
+	max-height: 240px;
+	border: 0;
+}

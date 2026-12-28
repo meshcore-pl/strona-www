@@ -67,7 +67,7 @@
 	}
 
 	#hero {
-		padding: calc(52px + var(--nav-h)) 20px 52px;
+		padding: calc(32px + var(--nav-h)) 20px calc(28px + var(--landscape-height));
 		text-align: center;
 	}
 

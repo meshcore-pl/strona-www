@@ -3,7 +3,7 @@ title: Materiały graficzne do pobrania
 description: Pobierz loga, banery i ikony MeshCore Polska oraz wkładki do paczek przygotowane do druku w formacie 150 x 100 mm.
 canonical: /dokumentacja/spolecznosc/materialy-graficzne
 createdAt: 12.07.2026
-updatedAt: 4.12.2026
+updatedAt: 28.12.2026
 themeColor: '#90020e'
 ---
 
@@ -12,12 +12,20 @@ Materiały graficzne MeshCore Polska możesz swobodnie pobierać i wykorzystywa�
 Bez odpowiedniej zgody nie używaj ich w sposób sugerujący, że reprezentujesz projekt MeshCore lub administrację.
 
 ## Loga
+<div class="docs-gallery">
+
 ![Logo MeshCore Polska](/images/brand/logo-1.jpg)
 ![Logo MeshCore Polska](/images/brand/logo-2.jpg)
 ![Logo MeshCore Polska](/images/brand/logo-3.jpg)
 
+</div>
+
 ## Ikony
-![Ikona MeshCore Polska](/images/logo/favicon-256x256.png)
+<div id="brand-icon">
+
+![Ikona MeshCore Polska](/images/logo/maskable-512x512.png)
+
+</div>
 
 **Ikony przeglądarki**
 
@@ -34,14 +42,19 @@ Bez odpowiedniej zgody nie używaj ich w sposób sugerujący, że reprezentujesz
 - [Ikona dla iPhone'a i iPada, 180 × 180 px (PNG)](/images/logo/apple-touch-icon.png)
 - [Ikona dla Androida i PWA, 192 × 192 px (PNG)](/images/logo/android-chrome-192x192.png)
 - [Ikona dla Androida i PWA, 512 × 512 px (PNG)](/images/logo/android-chrome-512x512.png)
+- [Ikona bez zaokrągleń, 512 × 512 px (PNG)](/images/logo/maskable-512x512.png)
 
 **Znak graficzny**
 
 - [Znak MCPL bez marginesów, 143 × 102 px (PNG)](/images/logo/mark.png)
 
 ## Banery
+<div class="docs-gallery">
+
 ![Baner MeshCore Polska](/images/brand/banner-2.jpg)
 ![Baner MeshCore Polska](/images/brand/banner-1.jpg)
+
+</div>
 
 - [Baner "Zapraszamy!" w pełnej jakości (PNG)](/images/brand/banner-2.png)
 - [Baner "Zapraszamy!" - wersja skompresowana (JPG)](/images/brand/banner-2.jpg)

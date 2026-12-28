@@ -1,7 +1,7 @@
 <!DOCTYPE html> <%
 const seo = buildSeo(domain, { ...locals, title });
 %>
-<html lang="pl" data-theme="winter">
+<html lang="pl" data-theme="<%= winterTheme ? 'winter' : 'classic' %>">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,8 +9,8 @@ const seo = buildSeo(domain, { ...locals, title });
 	<meta name="theme-color" content="<%= locals.themeColor || defaultThemeColor %>">
 
 	<!-- JavaScript -->
-	<script src="/js/theme.js"></script>
-	<script src="<%= cdn %>/js/progressbar.js" crossorigin defer></script>
+	<% if (winterTheme) { %><script src="/js/theme.js"></script>
+	<% } %><script src="<%= cdn %>/js/progressbar.js" crossorigin defer></script>
 
 	<!-- Icons & manifest -->
 	<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
@@ -30,7 +30,7 @@ const seo = buildSeo(domain, { ...locals, title });
 	<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,800;1,900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 
 	<%
-	const BASE_SHEETS = ['global', 'winter'];
+	const BASE_SHEETS = ['global', ...(winterTheme ? ['winter'] : [])];
 	const BUNDLES = {
 		index: ['index', 'index/timeline', 'index/network', 'index/sections', 'index/cards', 'index/steps', 'index/profile', 'index/cta', 'index/responsive'],
 		docs: ['docs', 'docs/cards', 'docs/layout', 'docs/sidebar', 'docs/content', 'docs/responsive'],
@@ -41,8 +41,8 @@ const seo = buildSeo(domain, { ...locals, title });
 
 </head>
 <body data-page="<%= locals.page || '' %>" data-cdn="<%= cdn %>">
-<div id="snow" aria-hidden="true"></div>
-<header id="nav">
+<% if (winterTheme) { %><div id="snow" aria-hidden="true"></div>
+<% } %><header id="nav">
 	<div id="nav__inner">
 		<a href="/" id="nav__brand">
 			<img id="nav__logo" src="/images/logo/logo-horizontal-dark-bg.svg" alt="MeshCore Polska" width="273" height="34">
@@ -60,14 +60,14 @@ const seo = buildSeo(domain, { ...locals, title });
 				<a href="/discord" class="btn btn--primary" id="nav__links-cta" target="_blank" title="Dołącz do naszego serwera Discord" rel="noopener">Serwer Discord</a>
 			</nav>
 			<a href="/discord" class="btn btn--primary btn--sm" id="nav__cta" target="_blank" title="Dołącz do naszego serwera Discord" rel="noopener">Serwer Discord</a>
-			<button id="nav__winter" type="button" aria-label="Motyw zimowy" aria-pressed="true">
+			<% if (winterTheme) { %><button id="nav__winter" type="button" aria-label="Motyw zimowy" aria-pressed="true">
 				<svg viewBox="0 0 24 24" aria-hidden="true">
 					<path d="M12 9L14.6 10.5L14.6 13.5L12 15L9.4 13.5L9.4 10.5Z"></path>
 					<path d="M12 9L12 2M9.79 4.15L12 5.7L14.21 4.15M14.6 10.5L20.66 7M17.69 6.16L17.46 8.85L19.9 9.99M14.6 13.5L20.66 17M19.9 14.01L17.46 15.15L17.69 17.84M12 15L12 22M14.21 19.85L12 18.3L9.79 19.85M9.4 13.5L3.34 17M6.31 17.84L6.54 15.15L4.1 14.01M9.4 10.5L3.34 7M4.1 9.99L6.54 8.85L6.31 6.16"></path>
 					<path d="M12 2h.01M20.66 7h.01M20.66 17h.01M12 22h.01M3.34 17h.01M3.34 7h.01" stroke-width="3.4"></path>
 				</svg>
 			</button>
-			<button id="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+			<% } %><button id="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
 				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
 			</button>
 		</div>

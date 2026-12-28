@@ -7,7 +7,7 @@
 		--bg: #060e1b;
 		--bg-alt: #0a1626;
 		--card: #0f2034;
-		--glass-bg: linear-gradient(160deg, #a4d8ff1c, #a4d8ff08 45%, transparent 75%), #0c1c30d9;
+		--glass-bg: linear-gradient(160deg, #a4d8ff0f, #a4d8ff05 45%, transparent 75%), #0c1c30d9;
 		--glass-bg-strong: #0b192be0;
 		--border: #a4d8ff26;
 		--border-strong: #a4d8ff4d;
@@ -77,6 +77,12 @@
 		background: rgb(8, 18, 33);
 	}
 
+	@media (min-width: 769px) {
+		[data-theme="winter"] body:has(#docs-layout) #nav:not(.nav--open) {
+			background: rgba(8, 18, 33, .3);
+		}
+	}
+
 	[data-theme="winter"] #outro #footer {
 		background: linear-gradient(180deg, #0b192bad, #0b192bcc);
 	}
@@ -123,32 +129,15 @@
 	}
 
 	[data-theme="winter"] #hero {
-		--landscape-height: min(clamp(108px, 11vw, 200px), 16svh);
-		display: grid;
-		align-items: center;
-		min-height: 100svh;
-		padding-top: calc(var(--nav-h) + 32px);
-		padding-bottom: var(--landscape-height);
+		--landscape: url('/images/winter/winter.svg');
 	}
 
-	[data-theme="winter"] #hero::before {
-		position: absolute;
-		inset: auto 0 0;
-		height: var(--landscape-height);
-		background: url('/images/winter/winter.svg') center bottom / max(100%, 980px) 100% no-repeat;
-		-webkit-mask-image: linear-gradient(#000 55%, transparent);
-		mask-image: linear-gradient(#000 55%, transparent);
-		pointer-events: none;
-		content: '';
-	}
-
-	[data-theme="winter"] #hero__inner {
-		width: 100%;
+	[data-theme="winter"] #hero h1 {
+		--aurora: linear-gradient(100deg, #2bd4a8, #36a6e6 55%, #7f66e8);
 	}
 
 	[data-theme="winter"] #hero h1 span {
 		color: #99e2ff;
-		text-shadow: 0 0 32px #4ccaff40;
 	}
 
 	@supports (background-clip: text) {
@@ -200,10 +189,6 @@
 		[data-theme="winter"] #mesh-map-glass {
 			background: #060e1bb3;
 		}
-
-		[data-theme="winter"] #hero {
-			padding-bottom: calc(var(--landscape-height) + 28px);
-		}
 	}
 }
 
@@ -214,29 +199,6 @@
 
 	[data-theme="winter"] #snow::after {
 		animation: snowfall 19s linear -6s infinite, snowdrift 5s ease-in-out -2s infinite alternate;
-	}
-
-	[data-theme="winter"] #hero::after {
-		position: absolute;
-		left: 50%;
-		bottom: calc(var(--landscape-height) * 155 / 176);
-		width: calc(var(--landscape-height) * .42);
-		aspect-ratio: 1;
-		translate: -50% 50%;
-		background: radial-gradient(circle, #fff 5%, #ff969f 9%, #ff304fc9 16%, #ff173c40 40%, transparent 70%);
-		animation: beacon 3.2s ease-in-out infinite;
-		pointer-events: none;
-		content: '';
-	}
-}
-
-@keyframes beacon {
-	0%, 38%, 100% {
-		opacity: 0;
-	}
-
-	8% {
-		opacity: 1;
 	}
 }
 

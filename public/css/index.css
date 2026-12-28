@@ -1,7 +1,47 @@
 #hero {
+	--landscape-height: min(clamp(108px, 11vw, 200px), 16svh);
 	position: relative;
+	display: grid;
 	overflow: hidden;
-	padding: calc(72px + var(--nav-h)) 24px 64px;
+	align-items: center;
+	min-height: 100svh;
+	padding: calc(32px + var(--nav-h)) 24px var(--landscape-height);
+}
+
+#hero::before {
+	position: absolute;
+	inset: auto 0 0;
+	height: var(--landscape-height);
+	background: var(--landscape, url('/images/landscape.svg')) center bottom / max(100%, 980px) 100% no-repeat;
+	-webkit-mask-image: linear-gradient(#000 82%, transparent);
+	mask-image: linear-gradient(#000 82%, transparent);
+	pointer-events: none;
+	content: '';
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+	#hero::after {
+		position: absolute;
+		left: 50%;
+		bottom: calc(var(--landscape-height) * 155 / 176);
+		width: calc(var(--landscape-height) * .42);
+		aspect-ratio: 1;
+		translate: -50% 50%;
+		background: radial-gradient(circle, #fff 5%, #ff969f 9%, #ff304fc9 16%, #ff173c40 40%, transparent 70%);
+		animation: beacon 3.2s ease-in-out infinite;
+		pointer-events: none;
+		content: '';
+	}
+}
+
+@keyframes beacon {
+	0%, 38%, 100% {
+		opacity: 0;
+	}
+
+	8% {
+		opacity: 1;
+	}
 }
 
 #hero__inner {
@@ -9,18 +49,55 @@
 	align-items: center;
 	gap: clamp(64px, 10vw, 180px);
 	grid-template-columns: minmax(0, 1fr) min(42%, 580px);
+	width: 100%;
 	max-width: var(--container-content);
 	margin: 0 auto;
 }
 
 #hero h1 {
+	--aurora: linear-gradient(100deg, #e01230, #c20e2b 45%, #b0125e);
+	position: relative;
 	margin-bottom: 27px;
 	font-size: 46px;
+	isolation: isolate;
 }
 
 #hero h1 span {
 	color: var(--red-bright);
-	text-shadow: 0 0 32px var(--red-glow);
+}
+
+@supports (background-clip: text) {
+	#hero h1::before {
+		position: absolute;
+		inset: 0;
+		z-index: -1;
+		background: var(--aurora);
+		background-clip: text;
+		color: transparent;
+		opacity: .55;
+		filter: blur(14px);
+		transform: translateY(4px);
+		pointer-events: none;
+		content: attr(data-text) / '';
+	}
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+	#hero h1::before {
+		animation: aurora 12s ease-in-out infinite alternate;
+	}
+}
+
+@keyframes aurora {
+	from {
+		opacity: .45;
+		transform: translate(-5px, 3px);
+	}
+
+	to {
+		opacity: .65;
+		transform: translate(5px, 6px);
+	}
 }
 
 #hero__lead {
