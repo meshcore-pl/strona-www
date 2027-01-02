@@ -4,7 +4,7 @@ Strona [meshcorepolska.org](https://meshcorepolska.org), czyli polska społeczno
 
 ## Uruchamianie
 
-- `node index.js`. Lint: `npx eslint .` (eslint nie jest w devDependencies). Brak kroku budowania: frontend to czysty CSS i JS z `public/`.
+- `node index.js`. Lint: `npm run lint` (eslint nie jest w devDependencies). Brak kroku budowania: frontend to czysty CSS i JS z `public/`.
 - Brak testów (`package.json` nie ma skryptu `test`). Nie dodawaj testów bez wyraźnego polecenia.
 - Produkcja: PM2, proces `mcwww` (`ecosystem.config.js`); `npm run update` = pull + `npm ci --omit=dev` + `pm2 restart mcwww`. Serwer po starcie wysyła `process.send('ready')` (PM2 `wait_ready`).
 - `.env` (wzór i lista zmiennych w `.env.example`, ładowany przez `process.loadEnvFile()`, nie dotenv).

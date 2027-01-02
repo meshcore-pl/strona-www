@@ -1,6 +1,6 @@
 {
   "name": "meshcore-polska",
-  "version": "1.12.1+20261228",
+  "version": "1.12.1+20270102",
   "private": true,
   "homepage": "https://meshcorepolska.org",
   "bugs": {
@@ -16,6 +16,7 @@
   "main": "index.js",
   "scripts": {
     "indexnow": "node global/IndexNow.js",
+    "lint": "eslint .",
     "m": "ncu -u && npm install && npm update",
     "pull": "git pull origin main && git submodule update --init",
     "theme-colors": "node scripts/themeColors.js",
@@ -32,8 +33,8 @@
     "express-rate-limit": "^8.7.6",
     "frontmatter-md": "^2.0.0",
     "helmet": "^9.0.0",
-    "marked": "^18.4.4",
-    "mongoose": "^9.13.7",
+    "marked": "^18.4.5",
+    "mongoose": "^9.14.2",
     "morgan": "^1.12.1",
     "msgpackr": "^2.1.6",
     "nodemailer": "^11.4.1",
